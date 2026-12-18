@@ -107,11 +107,13 @@ El incumplimiento injustificado de la orden de ejecución despliega consecuencia
 **No.** El análisis individualizado conforme a la **LSENPC** —y especialmente a la distinción esencial entre **obra mayor** y **obra menor** del **art. 2.g) y h) LSENPC** y del **art. 372.3.a) LSENPC**— demuestra que existen actuaciones atípicas (exentas) y errores graves de calificación:
 
 #### 1) Reparación de saneamiento interior
+
 - **Imputación:** **INCORRECTA (no constituye infracción).**
 - **Fundamento:** Está amparada por la orden de ejecución municipal y, por tanto, **exceptuada de licencia y de comunicación previa** conforme al **art. 331.4 de la LSENPC**. No hay conducta típica.
 - **Calificación:** **Incorrecta como grave.** Incluso en la hipótesis subsidiaria de que el Ayuntamiento considerase que parte de la reconstrucción excedió lo estrictamente ordenado, sería una obra menor de conservación de instalaciones sujeta a **comunicación previa** (**art. 332.1.a/j LSENPC**), lo que constituiría infracción **LEVE** (**art. 372.3.a, inciso final, LSENPC**), nunca grave.
 
 #### 2) Pintado de fachada trasera y pasillos interiores *(debe desdoblarse en dos actuaciones distintas)*
+
 - **2a) Pintado de pasillos interiores:**
   - **Imputación:** **INCORRECTA (actuación exenta).** El **art. 333.1.c) de la LSENPC** exonera de título habilitante *"las obras de conservación o reforma consistentes en la sustitución de acabados interiores de una vivienda o local, como solados, alicatados, yesos y pinturas, cuando no estén protegidos arquitectónicamente"*. Si bien una interpretación literal estricta podría discutir si los pasillos comunitarios encajan en "vivienda o local" o en zonas comunes sujetas a comunicación previa, la interpretación sistemática finalista extiende la exención a acabados interiores pictóricos en edificios no catalogados. Incluso bajo la tesis más restrictiva, sería obra menor → infracción **LEVE**, nunca grave.
 - **2b) Pintado de fachada trasera:**
@@ -119,12 +121,14 @@ El incumplimiento injustificado de la orden de ejecución despliega consecuencia
   - **Calificación:** **INCORRECTA como grave.** Conforme al **art. 372.3.a) de la LSENPC**, ejecutar obras sin título solo es infracción grave *"cuando se trate de obras mayores; en otro caso, serán consideradas leves"*. Según el **art. 2.g) y h) de la LSENPC**, el mero repintado de una fachada trasera es una **obra menor** (no es de técnica compleja ni altera volumen, estructura, uso o diseño exterior sustancial). Por tanto, su calificación correcta es infracción **LEVE** (**art. 372.2 y 372.3.a in fine LSENPC**).
 
 #### 3) Modificación parcial de la rampa de acceso a la planta de sótano del garaje
+
 - **Imputación:** **CORRECTA.** Modificar la pendiente/geometría de una rampa de garaje excede del mero acabado interior y requiere, como mínimo, **comunicación previa** (**art. 332.1.a LSENPC**), o bien **licencia urbanística** si afectase a la rasante exterior, a la apertura/modificación de accesos en vía pública o a la fachada general (**art. 330.1.f y k LSENPC**).
 - **Calificación:** **CONDICIONAL (no puede calificarse automáticamente como grave sin acreditación técnica).**
   - De acuerdo con el **art. 372.3.a)** en relación con el **art. 2.g) y h) de la LSENPC**, será infracción **GRAVE** **únicamente si el informe técnico acredita que constituye "obra mayor"** (por tratarse de técnica compleja que afecta a elementos estructurales, forjados o cimentación, o que incide en condiciones esenciales de seguridad de utilización, accesibilidad o seguridad contra incendios del CTE).
   - Por el contrario, si se trata de un simple reperfilado o recrecido superficial de la capa de rodadura sin afección estructural ni de seguridad normativa (*obra menor*), deberá recalificarse como infracción **LEVE** (**art. 372.3.a in fine LSENPC**).
 
 #### 4) Nueva construcción (pequeño kiosko de madera) ocupando zona de retranqueo trasera
+
 - **Imputación:** **CORRECTA.** La implantación de una construcción de nueva planta o instalación similar/prefabricada en el jardín trasero requiere preceptivamente **licencia urbanística municipal** (**art. 330.1.c, d y f LSENPC**; **art. 11.4.b y c TRLSRU**).
 - **Calificación:** **Es infracción GRAVE, PERO está mal tipificada si se aplica el tipo general del art. 372.3.a) LSENPC en lugar del tipo específico del art. 381.b) LSENPC.**
   - Al ejecutarse **ocupando la zona de retranqueo trasera**, la construcción **incumple los retranqueos a linderos** fijados por el planeamiento y **no resulta legalizable**.
@@ -177,24 +181,14 @@ El incumplimiento injustificado de la orden de ejecución despliega consecuencia
 
 ---
 
-## Valoración Final Personal e Individualizada
-
-<!-- GEMINI: El caso planteado refleja con mucha claridad la tensión habitual entre la **eficacia administrativa urgente** y las **garantías jurídicas del administrado** en el urbanismo canario. En un primer momento, la actuación del Ayuntamiento responde a un problema real de salubridad pública que no admite demoras: un vertido de aguas negras requiere intervención inmediata del Alcalde y obliga de forma directa a la Comunidad de Propietarios, sin que puedan ampararse en dilaciones internas de la Junta. Sin embargo, fijar cinco días para reconstruir una canalización y una tanquilla subterránea evidencia que, en ocasiones, las órdenes de ejecución dictan plazos estándar sin comprobar previamente la complejidad constructiva real de la avería.
-
-En segundo lugar, la evolución del supuesto ilustra uno de los errores más frecuentes y costosos en las comunidades de propietarios: la tentación del *"ya que la contrata está aquí"*. Mientras la Comunidad contaba con plena cobertura legal y exención de licencia o comunicación previa para ejecutar la reparación ordenada por el Alcalde (art. 331.4 LSENPC), la decisión improvisada de su Directiva de añadir obras estéticas, modificar la rampa del garaje e implantar un kiosko en el retranqueo trasero rompe esa protección, genera conflictos internos al haberse saltado el acuerdo de la Junta exigido por la LPH y desencadena responsabilidades urbanísticas tanto frente al Ayuntamiento como frente a un vecino especialmente vigilante.
-
-Por último, el expediente sancionador incoado muestra que la potestad disciplinaria municipal tampoco puede ejercerse de manera indiscriminada. Calificar en bloque cuatro actuaciones heterogéneas como infracciones graves vulnera el principio de tipicidad y proporcionalidad de la LSENPC: ni puede sancionarse lo que venía exigido por una orden de ejecución ni cabe equiparar el pintado de una fachada con una construcción ilegalizable en zona de retranqueo, que además cuenta con su propio tipo específico (art. 381.b LSENPC). Frente a una situación así, la salida jurídicamente más sensata para la Comunidad pasa por presentar alegaciones técnicas que depuren las imputaciones atípicas y rebajen la calificación a leve donde corresponda, retirar de inmediato el kiosko del retranqueo y acogerse a las importantes reducciones acumulables del artículo 400 de la LSENPC. -->
-
-<span style="color: #1D4ED8;"><em>El Ayuntamiento se quedo corto en el plazo de dias para ejecutar las obras, y en dispersar sanciones a granel. Despues del maravilloso trabajo de analisis hecho por Google Antigravity, mi aportacion fue imaginar una presentation ante la Junta de Propietarios explicando las opciones para navegar las sanciones y ofreciendo una calculadora interactiva para estimar las consecuencias economicas (vease el enlace mas abajo). En las mejores condiciones, obtuve una derrama media de 106 euros asumiendo 12 viviendas.</em></span>
-
 ## Caso real
 
 Desde mi propia experiencia como copropietario en un edificio residencial en régimen de propiedad horizontal en Puerto de la Cruz (Tenerife), el supuesto de esta tarea resulta extraordinariamente realista. En nuestra comunidad hemos sufrido exactamente el mismo tipo de patología en la red de saneamiento: atascos reiterados en bajantes comunitarios y en la fosa séptica derivados del mal uso (toallitas), reparaciones parciales reactivas —en nuestro caso sin que mediara orden de ejecución municipal— y fricciones constantes entre lo que corresponde asumir a la comunidad y lo que se intenta derivar al propietario individual.
 
 Al mismo tiempo, haber vivido recientemente un conflicto grave de gobernanza interna —con el cese de una administración que se negó durante meses a entregar la documentación comunitaria, la aparición de actas paralelas sin firma de la presidencia (en abierta tensión con el art. 19.3 LPH) y la necesidad de convocar una junta extraordinaria solo para autorizar acciones judiciales de recuperación documental— me hace valorar de forma muy distinta dos claves legales de este ejercicio:
 
-Por qué es imprescindible el art. 10.1.a) LPH (y la exención del art. 331.4 LSENPC): cuando una comunidad atraviesa bloqueos internos, esperar a un acuerdo de Junta para acometer una reparación urgente de salubridad sería inviable; la ley acierta al hacer obligatoria la obra de conservación sin votación previa. Sin embargo, esa misma realidad demuestra que plazos administrativos rígidos como cinco días para reconstruir una tanquilla resultan poco realistas cuando hay que contratar obra, localizar documentación técnica o aprobar derramas, haciendo esencial la ampliación de plazo (art. 32 LPACAP).
-Por qué el «ya que estamos» de la Directiva es tan peligroso: precisamente porque la vida comunitaria ya es suficientemente conflictiva en torno a competencias y acuerdos, que una Directiva aproveche una obra obligatoria para ejecutar actuaciones voluntarias sin acuerdo de Junta (art. 17 LPH) ni título municipal —y menos aún invadiendo un retranqueo— multiplica el riesgo jurídico para todos los vecinos. Frente a ello, el Ayuntamiento tampoco puede responder calificando en bloque las cuatro obras como graves sin respetar el principio de tipicidad ni el tipo específico del art. 381.b LSENPC; la salida más racional pasa por depurar jurídicamente las imputaciones, retirar de inmediato lo ilegalizable y acogerse a las reducciones acumulables del art. 400 LSENPC.
+1. **Por qué es imprescindible el art. 10.1.a) LPH (y la exención del art. 331.4 LSENPC):** cuando una comunidad atraviesa bloqueos internos, esperar a un acuerdo de Junta para acometer una reparación urgente de salubridad sería inviable; la ley acierta al hacer obligatoria la obra de conservación sin votación previa. Sin embargo, esa misma realidad demuestra que plazos administrativos rígidos como cinco días para reconstruir una tanquilla resultan poco realistas cuando hay que contratar obra, localizar documentación técnica o aprobar derramas, haciendo esencial la ampliación de plazo (art. 32 LPACAP).
+2. **Por qué el «ya que estamos» de la Directiva es tan peligroso:** precisamente porque la vida comunitaria ya es suficientemente conflictiva en torno a competencias y acuerdos, que una Directiva aproveche una obra obligatoria para ejecutar actuaciones voluntarias sin acuerdo de Junta (art. 17 LPH) ni título municipal —y menos aún invadiendo un retranqueo— multiplica el riesgo jurídico para todos los vecinos. Frente a ello, el Ayuntamiento tampoco puede responder calificando en bloque las cuatro obras como graves sin respetar el principio de tipicidad ni el tipo específico del art. 381.b LSENPC; la salida más racional pasa por depurar jurídicamente las imputaciones, retirar de inmediato lo ilegalizable y acogerse a las reducciones acumulables del art. 400 LSENPC.
 
 ---
 
@@ -203,10 +197,26 @@ Por qué el «ya que estamos» de la Directiva es tan peligroso: precisamente po
 Para facilitar la exposición ante la **Junta de Propietarios** sobre sus opciones de defensa, la provisión presupuestaria recomendada y el impacto de las reducciones acumulables del **art. 400 de la LSENPC**, se ha habilitado una calculadora web interactiva (derivada de la formalización normativa del supuesto):
 
 - **Calculadora interactiva en línea (GitHub Pages del repositorio):**  
-  https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Tarea_5/viewers/junta_propietarios.html
+  <a href="https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Tarea_5/viewers/junta_propietarios.html" style="color: #1D4ED8; text-decoration: underline;">https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Tarea_5/viewers/junta_propietarios.html</a>
+
+![Comparativa de sanciones LSENPC y árboles de justificación](viewers/tarea5_pdf_figure.svg)
 
 ---
 
 ## Referencia y Atribución Tecnológica
 
-- **Google DeepMind (2026).** *Asistencia computacional y apoyo de modelos Gemini / Antigravity en la estructuración normativa, modelado lógico y desarrollo de la calculadora interactiva de sanciones.* Disponible en: https://deepmind.google/
+- **Google DeepMind (2026).** *Asistencia computacional y apoyo de modelos Gemini / Antigravity en la estructuración normativa, modelado lógico y desarrollo de la calculadora interactiva de sanciones.* Disponible en: <a href="https://deepmind.google/" style="color: #1D4ED8; text-decoration: underline;">https://deepmind.google/</a>
+
+---
+
+## <span style="color: #4D7C0F;">Valoración Final Personal e Individualizada</span>
+
+<!-- GEMINI: El caso planteado refleja con mucha claridad la tensión habitual entre la **eficacia administrativa urgente** y las **garantías jurídicas del administrado** en el urbanismo canario. En un primer momento, la actuación del Ayuntamiento responde a un problema real de salubridad pública que no admite demoras: un vertido de aguas negras requiere intervención inmediata del Alcalde y obliga de forma directa a la Comunidad de Propietarios, sin que puedan ampararse en dilaciones internas de la Junta. Sin embargo, fijar cinco días para reconstruir una canalización y una tanquilla subterránea evidencia que, en ocasiones, las órdenes de ejecución dictan plazos estándar sin comprobar previamente la complejidad constructiva real de la avería.
+
+En segundo lugar, la evolución del supuesto ilustra uno de los errores más frecuentes y costosos en las comunidades de propietarios: la tentación del *"ya que la contrata está aquí"*. Mientras la Comunidad contaba con plena cobertura legal y exención de licencia o comunicación previa para ejecutar la reparación ordenada por el Alcalde (art. 331.4 LSENPC), la decisión improvisada de su Directiva de añadir obras estéticas, modificar la rampa del garaje e implantar un kiosko en el retranqueo trasero rompe esa protección, genera conflictos internos al haberse saltado el acuerdo de la Junta exigido por la LPH y desencadena responsabilidades urbanísticas tanto frente al Ayuntamiento como frente a un vecino especialmente vigilante.
+
+Por último, el expediente sancionador incoado muestra que la potestad disciplinaria municipal tampoco puede ejercerse de manera indiscriminada. Calificar en bloque cuatro actuaciones heterogéneas como infracciones graves vulnera el principio de tipicidad y proporcionalidad de la LSENPC: ni puede sancionarse lo que venía exigido por una orden de ejecución ni cabe equiparar el pintado de una fachada con una construcción ilegalizable en zona de retranqueo, que además cuenta con su propio tipo específico (art. 381.b LSENPC). Frente a una situación así, la salida jurídicamente más sensata para la Comunidad pasa por presentar alegaciones técnicas que depuren las imputaciones atípicas y rebajen la calificación a leve donde corresponda, retirar de inmediato el kiosko del retranqueo y acogerse a las importantes reducciones acumulables del artículo 400 de la LSENPC. -->
+
+<div style="background-color: #FDF2F8; border: 1px solid #FBCFE8; border-left: 4px solid #DB2777; border-radius: 10px; padding: 12px 16px; color: #3F6212;">
+  <em>El Ayuntamiento se quedó corto en el plazo de días para ejecutar las obras, y en dispersar sanciones a granel. Después del maravilloso trabajo de análisis hecho por Google Antigravity, mi aportación fue imaginar una presentación ante la Junta de Propietarios explicando las opciones para navegar las sanciones y ofreciendo una calculadora interactiva para estimar las consecuencias económicas (véase el enlace del Anexo). En las mejores condiciones, obtuve una derrama media de 106 euros asumiendo 12 viviendas.</em>
+</div>
