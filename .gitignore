@@ -238,3 +238,8 @@ zotero_local_key.json
 !Tareas/Tarea_4/fig8_real_sc_tenerife_case.svg
 !Tareas/Tarea_4/El Tablero - Google Earth -Screenshot 2026-11-20 153620.png
 *.png
+
+
+*.svg
+*/*/.obsidian/*
+*/.obsidian

@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open Active HTML in Chrome",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-Command",
+        "if (@('.html','.htm','.svg') -notcontains $env:TARGET_EXT.ToLower()) { Write-Error 'Active file is not an HTML/SVG file.'; exit 1 }; Start-Process chrome -ArgumentList ([char]34 + $env:TARGET_FILE + [char]34)"
+      ],
+      "options": {
+        "env": {
+          "TARGET_FILE": "${file}",
+          "TARGET_EXT": "${fileExtname}"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "silent",
+        "panel": "shared",
+        "close": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "nodes": [
+    {
+      "id": "case_root",
+      "type": "text",
+      "x": 0,
+      "y": 340,
+      "width": 300,
+      "height": 170,
+      "text": "## Tarea 5 - s(CASP) Canarias\nOrigen: `tarea5_results.json`\n\n- Ley 4/2017 LSENPC\n- Decreto 182/2018 RIPLUC\n- Ley 49/1960 LPH",
+      "color": "5"
+    },
+    {
+      "id": "work_reparacion_saneamiento",
+      "type": "text",
+      "x": 380,
+      "y": 40,
+      "width": 320,
+      "height": 150,
+      "text": "### 1. Reparacion de saneamiento interior\n- **Titulo:** Exenta de titulo (Art. 331.4 LSENPC)\n- **Junta:** `no_requiere_para_aprobar_obra`",
+      "color": "4"
+    },
+    {
+      "id": "world_reparacion_saneamiento_1",
+      "type": "text",
+      "x": 780,
+      "y": 0,
+      "width": 320,
+      "height": 160,
+      "text": "### EXENTA\n- **Escala:** 0 - 0 EUR\n- **Mitad inf. (398.2):** 0 - 0 EUR\n- **Base:** Art. 331.4 LSENPC",
+      "color": "4"
+    },
+    {
+      "id": "prem_reparacion_saneamiento_1_0",
+      "type": "text",
+      "x": 1180,
+      "y": 0,
+      "width": 380,
+      "height": 115,
+      "text": "**[rule]** `exenta_titulo_urbanistico(reparacion_saneamiento,art_331_4_orden_ejecucion)`\n  - `bajo_orden_ejecucion(reparacion_saneamiento)`",
+      "color": "5"
+    },
+    {
+      "id": "work_pintado_pasillos",
+      "type": "text",
+      "x": 380,
+      "y": 320,
+      "width": 320,
+      "height": 150,
+      "text": "### 2a. Pintado de pasillos interiores\n- **Titulo:** Exenta de titulo (Art. 333.1.c LSENPC)\n- **Junta:** `si_requiere_acuerdo_previo`",
+      "color": "4"
+    },
+    {
+      "id": "world_pintado_pasillos_1",
+      "type": "text",
+      "x": 780,
+      "y": 280,
+      "width": 320,
+      "height": 160,
+      "text": "### EXENTA\n- **Escala:** 0 - 0 EUR\n- **Mitad inf. (398.2):** 0 - 0 EUR\n- **Base:** Art. 333.1.c LSENPC",
+      "color": "4"
+    },
+    {
+      "id": "prem_pintado_pasillos_1_0",
+      "type": "text",
+      "x": 1180,
+      "y": 280,
+      "width": 380,
+      "height": 115,
+      "text": "**[rule]** `exenta_titulo_urbanistico(pintado_pasillos,art_333_1_c_acabados_interiores)`\n  - `acabado_interior_no_protegido(pintado_pasillos)`\n  - `edificio_no_catalogado(edificio_comunidad)`\n  - `not bajo_orden_ejecucion(pintado_pasillos)`",
+      "color": "5"
+    },
+    {
+      "id": "work_pintado_fachada_trasera",
+      "type": "text",
+      "x": 380,
+      "y": 600,
+      "width": 320,
+      "height": 150,
+      "text": "### 2b. Pintado de fachada trasera\n- **Titulo:** Comunicacion previa (Art. 332.1.a/b LSENPC)\n- **Junta:** `si_requiere_acuerdo_previo`",
+      "color": "3"
+    },
+    {
+      "id": "world_pintado_fachada_trasera_1",
+      "type": "text",
+      "x": 780,
+      "y": 560,
+      "width": 320,
+      "height": 160,
+      "text": "### LEVE\n- **Escala:** 60 - 6.000 EUR\n- **Mitad inf. (398.2):** 60 - 3.030 EUR\n- **Base:** Arts. 372.3.a y 373.a",
+      "color": "3"
+    },
+    {
+      "id": "prem_pintado_fachada_trasera_1_0",
+      "type": "text",
+      "x": 1180,
+      "y": 560,
+      "width": 380,
+      "height": 85,
+      "text": "**[fact]** `obra_menor(pintado_fachada_trasera)`",
+      "color": "4"
+    },
+    {
+      "id": "prem_pintado_fachada_trasera_1_1",
+      "type": "text",
+      "x": 1180,
+      "y": 665,
+      "width": 380,
+      "height": 115,
+      "text": "**[negation]** `not tipo_especifico_art_381_b(pintado_fachada_trasera)`\n  - `not incumple_retranqueo(pintado_fachada_trasera)`",
+      "color": "3"
+    },
+    {
+      "id": "prem_pintado_fachada_trasera_1_2",
+      "type": "text",
+      "x": 1180,
+      "y": 800,
+      "width": 380,
+      "height": 85,
+      "text": "**[negation]** `not exenta_titulo_urbanistico(pintado_fachada_trasera,_)`",
+      "color": "3"
+    },
+    {
+      "id": "work_modificacion_rampa",
+      "type": "text",
+      "x": 380,
+      "y": 1110,
+      "width": 320,
+      "height": 150,
+      "text": "### 3. Modificacion de rampa de garaje\n- **Titulo:** Com. previa / Licencia (Art. 332.1.a / 330.1)\n- **Junta:** `si_requiere_acuerdo_previo`",
+      "color": "6"
+    },
+    {
+      "id": "world_modificacion_rampa_1",
+      "type": "text",
+      "x": 780,
+      "y": 955,
+      "width": 320,
+      "height": 160,
+      "text": "### GRAVE GENERAL\n- **Escala:** 6.001 - 150.000 EUR\n- **Mitad inf. (398.2):** 6.001 - 78.000 EUR\n- **Base:** Arts. 372.3.a y 373.b",
+      "color": "6"
+    },
+    {
+      "id": "prem_modificacion_rampa_1_0",
+      "type": "text",
+      "x": 1180,
+      "y": 955,
+      "width": 380,
+      "height": 115,
+      "text": "**[rule]** `obra_mayor(modificacion_rampa)`\n  - `not obra_menor(modificacion_rampa)`",
+      "color": "5"
+    },
+    {
+      "id": "prem_modificacion_rampa_1_1",
+      "type": "text",
+      "x": 1180,
+      "y": 1090,
+      "width": 380,
+      "height": 115,
+      "text": "**[negation]** `not tipo_especifico_art_381_b(modificacion_rampa)`\n  - `not incumple_retranqueo(modificacion_rampa)`",
+      "color": "3"
+    },
+    {
+      "id": "prem_modificacion_rampa_1_2",
+      "type": "text",
+      "x": 1180,
+      "y": 1225,
+      "width": 380,
+      "height": 85,
+      "text": "**[negation]** `not exenta_titulo_urbanistico(modificacion_rampa,_)`",
+      "color": "3"
+    },
+    {
+      "id": "world_modificacion_rampa_2",
+      "type": "text",
+      "x": 780,
+      "y": 1300,
+      "width": 320,
+      "height": 160,
+      "text": "### LEVE\n- **Escala:** 60 - 6.000 EUR\n- **Mitad inf. (398.2):** 60 - 3.030 EUR\n- **Base:** Arts. 372.3.a y 373.a",
+      "color": "3"
+    },
+    {
+      "id": "prem_modificacion_rampa_2_0",
+      "type": "text",
+      "x": 1180,
+      "y": 1300,
+      "width": 380,
+      "height": 115,
+      "text": "**[rule]** `obra_menor(modificacion_rampa)`\n  - `not obra_mayor(modificacion_rampa)`",
+      "color": "5"
+    },
+    {
+      "id": "prem_modificacion_rampa_2_1",
+      "type": "text",
+      "x": 1180,
+      "y": 1435,
+      "width": 380,
+      "height": 115,
+      "text": "**[negation]** `not tipo_especifico_art_381_b(modificacion_rampa)`\n  - `not incumple_retranqueo(modificacion_rampa)`",
+      "color": "3"
+    },
+    {
+      "id": "prem_modificacion_rampa_2_2",
+      "type": "text",
+      "x": 1180,
+      "y": 1570,
+      "width": 380,
+      "height": 85,
+      "text": "**[negation]** `not exenta_titulo_urbanistico(modificacion_rampa,_)`",
+      "color": "3"
+    },
+    {
+      "id": "work_kiosko_retranqueo",
+      "type": "text",
+      "x": 380,
+      "y": 1735,
+      "width": 320,
+      "height": 150,
+      "text": "### 4. Kiosko en zona de retranqueo trasera\n- **Titulo:** Licencia urbanistica (Art. 330.1.c/d LSENPC)\n- **Junta:** `si_requiere_acuerdo_previo`",
+      "color": "1"
+    },
+    {
+      "id": "world_kiosko_retranqueo_1",
+      "type": "text",
+      "x": 780,
+      "y": 1695,
+      "width": 320,
+      "height": 160,
+      "text": "### GRAVE ESPECIFICA\n- **Escala:** 3.000 - 80.000 EUR\n- **Mitad inf. (398.2):** 3.000 - 41.500 EUR\n- **Base:** Art. 381.b (374 y 394.2)",
+      "color": "1"
+    },
+    {
+      "id": "prem_kiosko_retranqueo_1_0",
+      "type": "text",
+      "x": 1180,
+      "y": 1695,
+      "width": 380,
+      "height": 115,
+      "text": "**[rule]** `tipo_especifico_art_381_b(kiosko_retranqueo)`\n  - `incumple_retranqueo(kiosko_retranqueo)`\n  - `no_legalizable(kiosko_retranqueo)`",
+      "color": "5"
+    },
+    {
+      "id": "prem_kiosko_retranqueo_1_1",
+      "type": "text",
+      "x": 1180,
+      "y": 1830,
+      "width": 380,
+      "height": 85,
+      "text": "**[negation]** `not exenta_titulo_urbanistico(kiosko_retranqueo,_)`",
+      "color": "3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_1",
+      "fromNode": "case_root",
+      "fromSide": "right",
+      "toNode": "work_reparacion_saneamiento",
+      "toSide": "left",
+      "label": "actuacion"
+    },
+    {
+      "id": "e_2",
+      "fromNode": "work_reparacion_saneamiento",
+      "fromSide": "right",
+      "toNode": "world_reparacion_saneamiento_1",
+      "toSide": "left",
+      "label": "resultado"
+    },
+    {
+      "id": "e_3",
+      "fromNode": "world_reparacion_saneamiento_1",
+      "fromSide": "right",
+      "toNode": "prem_reparacion_saneamiento_1_0",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_4",
+      "fromNode": "case_root",
+      "fromSide": "right",
+      "toNode": "work_pintado_pasillos",
+      "toSide": "left",
+      "label": "actuacion"
+    },
+    {
+      "id": "e_5",
+      "fromNode": "work_pintado_pasillos",
+      "fromSide": "right",
+      "toNode": "world_pintado_pasillos_1",
+      "toSide": "left",
+      "label": "resultado"
+    },
+    {
+      "id": "e_6",
+      "fromNode": "world_pintado_pasillos_1",
+      "fromSide": "right",
+      "toNode": "prem_pintado_pasillos_1_0",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_7",
+      "fromNode": "case_root",
+      "fromSide": "right",
+      "toNode": "work_pintado_fachada_trasera",
+      "toSide": "left",
+      "label": "actuacion"
+    },
+    {
+      "id": "e_8",
+      "fromNode": "work_pintado_fachada_trasera",
+      "fromSide": "right",
+      "toNode": "world_pintado_fachada_trasera_1",
+      "toSide": "left",
+      "label": "resultado"
+    },
+    {
+      "id": "e_9",
+      "fromNode": "world_pintado_fachada_trasera_1",
+      "fromSide": "right",
+      "toNode": "prem_pintado_fachada_trasera_1_0",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_10",
+      "fromNode": "world_pintado_fachada_trasera_1",
+      "fromSide": "right",
+      "toNode": "prem_pintado_fachada_trasera_1_1",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_11",
+      "fromNode": "world_pintado_fachada_trasera_1",
+      "fromSide": "right",
+      "toNode": "prem_pintado_fachada_trasera_1_2",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_12",
+      "fromNode": "case_root",
+      "fromSide": "right",
+      "toNode": "work_modificacion_rampa",
+      "toSide": "left",
+      "label": "actuacion"
+    },
+    {
+      "id": "e_13",
+      "fromNode": "work_modificacion_rampa",
+      "fromSide": "right",
+      "toNode": "world_modificacion_rampa_1",
+      "toSide": "left",
+      "label": "mundo A/B"
+    },
+    {
+      "id": "e_14",
+      "fromNode": "world_modificacion_rampa_1",
+      "fromSide": "right",
+      "toNode": "prem_modificacion_rampa_1_0",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_15",
+      "fromNode": "world_modificacion_rampa_1",
+      "fromSide": "right",
+      "toNode": "prem_modificacion_rampa_1_1",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_16",
+      "fromNode": "world_modificacion_rampa_1",
+      "fromSide": "right",
+      "toNode": "prem_modificacion_rampa_1_2",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_17",
+      "fromNode": "work_modificacion_rampa",
+      "fromSide": "right",
+      "toNode": "world_modificacion_rampa_2",
+      "toSide": "left",
+      "label": "mundo A/B"
+    },
+    {
+      "id": "e_18",
+      "fromNode": "world_modificacion_rampa_2",
+      "fromSide": "right",
+      "toNode": "prem_modificacion_rampa_2_0",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_19",
+      "fromNode": "world_modificacion_rampa_2",
+      "fromSide": "right",
+      "toNode": "prem_modificacion_rampa_2_1",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_20",
+      "fromNode": "world_modificacion_rampa_2",
+      "fromSide": "right",
+      "toNode": "prem_modificacion_rampa_2_2",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_21",
+      "fromNode": "case_root",
+      "fromSide": "right",
+      "toNode": "work_kiosko_retranqueo",
+      "toSide": "left",
+      "label": "actuacion"
+    },
+    {
+      "id": "e_22",
+      "fromNode": "work_kiosko_retranqueo",
+      "fromSide": "right",
+      "toNode": "world_kiosko_retranqueo_1",
+      "toSide": "left",
+      "label": "resultado"
+    },
+    {
+      "id": "e_23",
+      "fromNode": "world_kiosko_retranqueo_1",
+      "fromSide": "right",
+      "toNode": "prem_kiosko_retranqueo_1_0",
+      "toSide": "left",
+      "label": "porque"
+    },
+    {
+      "id": "e_24",
+      "fromNode": "world_kiosko_retranqueo_1",
+      "fromSide": "right",
+      "toNode": "prem_kiosko_retranqueo_1_1",
+      "toSide": "left",
+      "label": "porque"
+    }
+  ]
+}

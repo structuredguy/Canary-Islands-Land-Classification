@@ -1,0 +1,383 @@
+{
+  "case_id":"tarea_5_canarias_urbanismo",
+  "normativa_base": [
+    "Ley 4/2017 LSENPC (Canarias)",
+    "Decreto 182/2018 RIPLUC (Canarias)",
+    "Ley 7/2015 LMC (Canarias)",
+    "RDL 7/2015 TRLSRU (Estatal)",
+    "Ley 49/1960 LPH (Estatal)",
+    "Ley 7/1985 LBRL (Estatal)"
+  ],
+  "q1_orden_ejecucion": {
+    "competencia": [
+      {
+	"aspecto":"si_regimen_comun",
+	"base":"LSENPC Arts. 268.1, 269.5, 272.1-2, 274; RIPLUC Arts. 50-53; LBRL Arts. 21.1.m, 21.1.s, 25.2.a/j; LMC Art. 31"
+      },
+      {
+	"aspecto":"matiz_gran_poblacion",
+	"base":"LBRL Art. 127.1 (en gran poblacion corresponde a la Junta de Gobierno Local salvo delegacion o urgencia)"
+      },
+      {
+	"aspecto":"matiz_plazo_5_dias",
+	"base":"RIPLUC Art. 52.1 y LPACAP Art. 32 (5 dias es exiguo para reconstruir tanquilla; procede pedir ampliacion sin suspender ejecutividad)"
+      }
+    ],
+    "consecuencias_incumplimiento": [
+      {
+	"articulo":"LSENPC Art. 272.3.a; LPACAP Arts. 101-102",
+	"descripcion":"A costa de la Comunidad por via de apremio",
+	"tipo":"ejecucion_subsidiaria"
+      },
+      {
+	"articulo":"LSENPC Art. 272.3.b; LPACAP Art. 103",
+	"descripcion":"Hasta 10 multas mensuales, maximo 10 pct coste estimado cada una",
+	"tipo":"multas_coercitivas"
+      },
+      {
+	"articulo":"LSENPC Art. 272.3 y Arts. 262-264",
+	"descripcion":"Regimen subsidiario de sustitucion del propietario",
+	"tipo":"ejecucion_por_sustitucion"
+      },
+      {
+	"articulo":"LSENPC Arts. 372.2 y 373.a",
+	"descripcion":"Multa de 60 a 6.000 EUR por incumplir orden de ejecucion",
+	"tipo":"sancion_urbanistica_leve"
+      },
+      {
+	"articulo":"LPH Art. 10.2.b",
+	"descripcion":"Propietarios que se opongan o demoren responden individualmente",
+	"tipo":"responsabilidad_individual_comunero"
+      },
+      {
+	"articulo":"CC Arts. 1902, 1907; LSENPC Art. 404",
+	"descripcion":"Danos a vecinos y a la red municipal",
+	"tipo":"danos_y_perjuicios"
+      }
+    ],
+    "obligatoriedad":"Obligatorio: TRLSRU Arts. 15.1.b, 17.3, 17.4 (limite 50 pct), 17.5.b; LSENPC Arts. 268.1, 272.1; LPH Art. 10.1.a; LPACAP Arts. 38, 39.1, 98"
+  },
+  "schema_version":"1.0",
+  "works": [
+    {
+      "error_ayuntamiento":"Actuacion exenta por orden de ejecucion (Art. 331.4 LSENPC); en todo caso seria leve, nunca grave",
+      "id":"reparacion_saneamiento",
+      "junta": {
+	"articulo":"LPH Art. 10.1.a y 20.c (la Junta solo fija derrama y pago ex Art. 10.2.a)",
+	"requerimiento":"no_requiere_para_aprobar_obra"
+      },
+      "titulo_habilitante": {"articulo":"art_331_4_orden_ejecucion","tipo":"exenta_sin_licencia_ni_comunicacion"},
+      "worlds": [
+	{
+	  "calificacion":"atipica_exenta",
+	  "escala_max_eur":0,
+	  "escala_min_eur":0,
+	  "fundamento":"art_331_4_orden_ejecucion",
+	  "mitad_inf_max_eur":0,
+	  "mitad_inf_min_eur":0,
+	  "proof_tree": {
+	    "children": [
+	      {
+		"children": [
+		  {
+		    "children": [],
+		    "kind":"fact",
+		    "label":"bajo_orden_ejecucion(reparacion_saneamiento)",
+		    "predicate":"bajo_orden_ejecucion/1"
+		  }
+		],
+		"kind":"rule",
+		"label":"exenta_titulo_urbanistico(reparacion_saneamiento,art_331_4_orden_ejecucion)",
+		"predicate":"exenta_titulo_urbanistico/2"
+	      }
+	    ],
+	    "kind":"rule",
+	    "label":"calificacion_y_multa(reparacion_saneamiento,atipica_exenta,0,0,0,0,art_331_4_orden_ejecucion)",
+	    "predicate":"calificacion_y_multa/7"
+	  },
+	  "world_index":1
+	}
+      ]
+    },
+    {
+      "error_ayuntamiento":"Acabado interior exento (Art. 333.1.c LSENPC); en interpretacion estricta seria leve",
+      "id":"pintado_pasillos",
+      "junta": {
+	"articulo":"LPH Art. 17 (obras voluntarias anadidas al margen de la orden)",
+	"requerimiento":"si_requiere_acuerdo_previo"
+      },
+      "titulo_habilitante": {"articulo":"art_333_1_c_acabados_interiores","tipo":"exenta_sin_licencia_ni_comunicacion"},
+      "worlds": [
+	{
+	  "calificacion":"atipica_exenta",
+	  "escala_max_eur":0,
+	  "escala_min_eur":0,
+	  "fundamento":"art_333_1_c_acabados_interiores",
+	  "mitad_inf_max_eur":0,
+	  "mitad_inf_min_eur":0,
+	  "proof_tree": {
+	    "children": [
+	      {
+		"children": [
+		  {
+		    "children": [],
+		    "kind":"fact",
+		    "label":"acabado_interior_no_protegido(pintado_pasillos)",
+		    "predicate":"acabado_interior_no_protegido/1"
+		  },
+		  {
+		    "children": [],
+		    "kind":"fact",
+		    "label":"edificio_no_catalogado(edificio_comunidad)",
+		    "predicate":"edificio_no_catalogado/1"
+		  },
+		  {
+		    "children": [],
+		    "kind":"negation",
+		    "label":"not bajo_orden_ejecucion(pintado_pasillos)",
+		    "predicate":"bajo_orden_ejecucion/1"
+		  }
+		],
+		"kind":"rule",
+		"label":"exenta_titulo_urbanistico(pintado_pasillos,art_333_1_c_acabados_interiores)",
+		"predicate":"exenta_titulo_urbanistico/2"
+	      }
+	    ],
+	    "kind":"rule",
+	    "label":"calificacion_y_multa(pintado_pasillos,atipica_exenta,0,0,0,0,art_333_1_c_acabados_interiores)",
+	    "predicate":"calificacion_y_multa/7"
+	  },
+	  "world_index":1
+	}
+      ]
+    },
+    {
+      "error_ayuntamiento":"Si hay infraccion por omitir comunicacion previa (Art. 332.1.b), pero es obra menor -> LEVE (Art. 372.3.a in fine)",
+      "id":"pintado_fachada_trasera",
+      "junta": {
+	"articulo":"LPH Art. 17 (obras voluntarias anadidas al margen de la orden)",
+	"requerimiento":"si_requiere_acuerdo_previo"
+      },
+      "titulo_habilitante": {"articulo":"art_332_1_a_y_b","tipo":"comunicacion_previa"},
+      "worlds": [
+	{
+	  "calificacion":"leve",
+	  "escala_max_eur":6000,
+	  "escala_min_eur":60,
+	  "fundamento":"art_372_3_a_in_fine_y_373_a",
+	  "mitad_inf_max_eur":3030,
+	  "mitad_inf_min_eur":60,
+	  "proof_tree": {
+	    "children": [
+	      {
+		"children": [],
+		"kind":"fact",
+		"label":"obra_menor(pintado_fachada_trasera)",
+		"predicate":"obra_menor/1"
+	      },
+	      {
+		"children": [
+		  {
+		    "children": [],
+		    "kind":"negation",
+		    "label":"not incumple_retranqueo(pintado_fachada_trasera)",
+		    "predicate":"incumple_retranqueo/1"
+		  }
+		],
+		"kind":"negation",
+		"label":"not tipo_especifico_art_381_b(pintado_fachada_trasera)",
+		"predicate":"tipo_especifico_art_381_b/1"
+	      },
+	      {
+		"children": [],
+		"kind":"negation",
+		"label":"not exenta_titulo_urbanistico(pintado_fachada_trasera,_)",
+		"predicate":"exenta_titulo_urbanistico/2"
+	      }
+	    ],
+	    "kind":"rule",
+	    "label":"calificacion_y_multa(pintado_fachada_trasera,leve,60,6000,60,3030,art_372_3_a_in_fine_y_373_a)",
+	    "predicate":"calificacion_y_multa/7"
+	  },
+	  "world_index":1
+	}
+      ]
+    },
+    {
+      "error_ayuntamiento":"No es automaticamente grave: exige informe tecnico que acredite obra mayor (Art. 2.g); si es obra menor -> LEVE",
+      "id":"modificacion_rampa",
+      "junta": {
+	"articulo":"LPH Art. 17 (obras voluntarias anadidas al margen de la orden)",
+	"requerimiento":"si_requiere_acuerdo_previo"
+      },
+      "titulo_habilitante": {
+	"articulo":"art_332_1_a_o_330_1_f_k",
+	"tipo":"comunicacion_previa_o_licencia_si_afecta_rasante"
+      },
+      "worlds": [
+	{
+	  "calificacion":"grave_general",
+	  "escala_max_eur":150000,
+	  "escala_min_eur":6001,
+	  "fundamento":"art_372_3_a_y_373_b",
+	  "mitad_inf_max_eur":78000,
+	  "mitad_inf_min_eur":6001,
+	  "proof_tree": {
+	    "children": [
+	      {
+		"children": [
+		  {
+		    "children": [
+		      {
+			"children": [],
+			"kind":"assumption",
+			"label":"assume obra_mayor(modificacion_rampa)",
+			"predicate":"obra_mayor/1"
+		      }
+		    ],
+		    "kind":"negation",
+		    "label":"not obra_menor(modificacion_rampa)",
+		    "predicate":"obra_menor/1"
+		  }
+		],
+		"kind":"rule",
+		"label":"obra_mayor(modificacion_rampa)",
+		"predicate":"obra_mayor/1"
+	      },
+	      {
+		"children": [
+		  {
+		    "children": [],
+		    "kind":"negation",
+		    "label":"not incumple_retranqueo(modificacion_rampa)",
+		    "predicate":"incumple_retranqueo/1"
+		  }
+		],
+		"kind":"negation",
+		"label":"not tipo_especifico_art_381_b(modificacion_rampa)",
+		"predicate":"tipo_especifico_art_381_b/1"
+	      },
+	      {
+		"children": [],
+		"kind":"negation",
+		"label":"not exenta_titulo_urbanistico(modificacion_rampa,_)",
+		"predicate":"exenta_titulo_urbanistico/2"
+	      }
+	    ],
+	    "kind":"rule",
+	    "label":"calificacion_y_multa(modificacion_rampa,grave_general,6001,150000,6001,78000,art_372_3_a_y_373_b)",
+	    "predicate":"calificacion_y_multa/7"
+	  },
+	  "world_index":1
+	},
+	{
+	  "calificacion":"leve",
+	  "escala_max_eur":6000,
+	  "escala_min_eur":60,
+	  "fundamento":"art_372_3_a_in_fine_y_373_a",
+	  "mitad_inf_max_eur":3030,
+	  "mitad_inf_min_eur":60,
+	  "proof_tree": {
+	    "children": [
+	      {
+		"children": [
+		  {
+		    "children": [
+		      {
+			"children": [],
+			"kind":"assumption",
+			"label":"assume obra_menor(modificacion_rampa)",
+			"predicate":"obra_menor/1"
+		      }
+		    ],
+		    "kind":"negation",
+		    "label":"not obra_mayor(modificacion_rampa)",
+		    "predicate":"obra_mayor/1"
+		  }
+		],
+		"kind":"rule",
+		"label":"obra_menor(modificacion_rampa)",
+		"predicate":"obra_menor/1"
+	      },
+	      {
+		"children": [
+		  {
+		    "children": [],
+		    "kind":"negation",
+		    "label":"not incumple_retranqueo(modificacion_rampa)",
+		    "predicate":"incumple_retranqueo/1"
+		  }
+		],
+		"kind":"negation",
+		"label":"not tipo_especifico_art_381_b(modificacion_rampa)",
+		"predicate":"tipo_especifico_art_381_b/1"
+	      },
+	      {
+		"children": [],
+		"kind":"negation",
+		"label":"not exenta_titulo_urbanistico(modificacion_rampa,_)",
+		"predicate":"exenta_titulo_urbanistico/2"
+	      }
+	    ],
+	    "kind":"rule",
+	    "label":"calificacion_y_multa(modificacion_rampa,leve,60,6000,60,3030,art_372_3_a_in_fine_y_373_a)",
+	    "predicate":"calificacion_y_multa/7"
+	  },
+	  "world_index":2
+	}
+      ]
+    },
+    {
+      "error_ayuntamiento":"Es grave, pero debe tipificarse por el tipo especifico del Art. 381.b (3.000-80.000 EUR) y no por el Art. 373.b (Arts. 374 y 394.2)",
+      "id":"kiosko_retranqueo",
+      "junta": {
+	"articulo":"LPH Art. 17 (obras voluntarias anadidas al margen de la orden)",
+	"requerimiento":"si_requiere_acuerdo_previo"
+      },
+      "titulo_habilitante": {"articulo":"art_330_1_c_d_y_trlsru_11_4_lic","tipo":"licencia_urbanistica"},
+      "worlds": [
+	{
+	  "calificacion":"grave_especifica",
+	  "escala_max_eur":80000,
+	  "escala_min_eur":3000,
+	  "fundamento":"art_381_b_lex_specialis",
+	  "mitad_inf_max_eur":41500,
+	  "mitad_inf_min_eur":3000,
+	  "proof_tree": {
+	    "children": [
+	      {
+		"children": [
+		  {
+		    "children": [],
+		    "kind":"fact",
+		    "label":"incumple_retranqueo(kiosko_retranqueo)",
+		    "predicate":"incumple_retranqueo/1"
+		  },
+		  {
+		    "children": [],
+		    "kind":"fact",
+		    "label":"no_legalizable(kiosko_retranqueo)",
+		    "predicate":"no_legalizable/1"
+		  }
+		],
+		"kind":"rule",
+		"label":"tipo_especifico_art_381_b(kiosko_retranqueo)",
+		"predicate":"tipo_especifico_art_381_b/1"
+	      },
+	      {
+		"children": [],
+		"kind":"negation",
+		"label":"not exenta_titulo_urbanistico(kiosko_retranqueo,_)",
+		"predicate":"exenta_titulo_urbanistico/2"
+	      }
+	    ],
+	    "kind":"rule",
+	    "label":"calificacion_y_multa(kiosko_retranqueo,grave_especifica,3000,80000,3000,41500,art_381_b_lex_specialis)",
+	    "predicate":"calificacion_y_multa/7"
+	  },
+	  "world_index":1
+	}
+      ]
+    }
+  ]
+}
