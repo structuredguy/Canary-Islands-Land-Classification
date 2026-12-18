@@ -243,3 +243,6 @@ zotero_local_key.json
 *.svg
 */*/.obsidian/*
 */.obsidian
+
+# Tarea 5
+!Tareas/Tarea_5/viewers/junta_propietarios.html

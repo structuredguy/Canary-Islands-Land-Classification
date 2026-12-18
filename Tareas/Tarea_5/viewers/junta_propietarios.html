@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junta de Propietarios - Opciones y Presupuesto de Sanciones (Tarea 5)</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #cbd5e1;
+    --accent: #1d4ed8;
+    --green-bg: #ecfdf5;
+    --green-bd: #10b981;
+    --green-tx: #065f46;
+    --amber-bg: #fffbeb;
+    --amber-bd: #f59e0b;
+    --amber-tx: #92400e;
+    --red-bg: #fef2f2;
+    --red-bd: #ef4444;
+    --red-tx: #991b1b;
+    --purple-bg: #f5f3ff;
+    --purple-bd: #8b5cf6;
+    --purple-tx: #5b21b6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 16px; }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #fff;
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 14px;
+  }
+  header h1 { margin: 0 0 6px 0; font-size: 1.32rem; }
+  header p { margin: 0; color: #dbeafe; font-size: 0.92rem; }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 13px 15px;
+  }
+  .kpi-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; font-weight: 700; }
+  .kpi-val { font-size: 1.24rem; font-weight: 800; margin-top: 4px; }
+  .kpi-note { font-size: 0.8rem; color: var(--muted); margin-top: 3px; }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+  }
+  .panel h2 { margin: 0 0 10px 0; font-size: 1.05rem; }
+  .controls-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+  }
+  .ctrl-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 0.88rem;
+  }
+  .ctrl-box label.title-lbl {
+    display: block;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 8px;
+    font-size: 0.84rem;
+    text-transform: uppercase;
+  }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 7px; }
+  .btn {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--text);
+    border-radius: 8px;
+    padding: 7px 11px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .btn:hover { background: #f1f5f9; }
+  .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .num-input {
+    width: 96px;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+  .chk-lbl { display: block; margin: 5px 0; cursor: pointer; }
+  .preset-bar {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-bottom: 12px;
+  }
+  .work-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 15px 17px;
+    margin-bottom: 12px;
+  }
+  .work-top {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start; justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .work-name { font-size: 1.03rem; font-weight: 700; }
+  .work-sub { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+  .badge {
+    font-size: 0.78rem; font-weight: 700;
+    padding: 4px 10px; border-radius: 999px; border: 1px solid transparent;
+  }
+  .b-atipica_exenta { background: var(--green-bg); border-color: var(--green-bd); color: var(--green-tx); }
+  .b-leve { background: var(--amber-bg); border-color: var(--amber-bd); color: var(--amber-tx); }
+  .b-grave_especifica { background: var(--red-bg); border-color: var(--red-bd); color: var(--red-tx); }
+  .b-grave_general { background: var(--purple-bg); border-color: var(--purple-bd); color: var(--purple-tx); }
+  .cols-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+    font-size: 0.86rem;
+  }
+  .info-cell {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 9px 11px;
+  }
+  .info-cell strong { display: block; font-size: 0.76rem; color: var(--muted); text-transform: uppercase; margin-bottom: 3px; }
+  .action-box {
+    margin-top: 10px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1e3a8a;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 0.86rem;
+  }
+  .err-note {
+    margin-top: 8px;
+    background: #fff7ed;
+    border: 1px solid #fdba74;
+    color: #9a3412;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+  .roadmap { margin: 0; padding-left: 20px; font-size: 0.9rem; }
+  .roadmap li { margin-bottom: 8px; }
+  details summary { cursor: pointer; font-weight: 700; font-size: 0.96rem; }
+  .q1-list { margin: 8px 0 0 0; padding-left: 18px; font-size: 0.88rem; }
+  .q1-list li { margin-bottom: 5px; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+    padding: 10px 6px 24px 6px;
+  }
+  @media (max-width: 600px) {
+    .wrap { padding: 10px; }
+    header { padding: 15px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Informe para la Junta de Propietarios: Opciones Legales y Presupuesto</h1>
+    <p>Estimaci&oacute;n pr&aacute;ctica de sanciones urban&iacute;sticas, estrategia de defensa y derrama por vivienda (Ley 4/2017 LSENPC y Ley 49/1960 LPH)</p>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="panel">
+    <h2>1. Simulador de Escenarios y Presupuesto para la Junta</h2>
+    <div class="preset-bar">
+      <button class="btn active" type="button" data-preset="recommended">Estrategia recomendada (Retirar kiosko + pronto pago)</button>
+      <button class="btn" type="button" data-preset="defend_only">Solo alegaciones (sin retirada previa)</button>
+      <button class="btn" type="button" data-preset="commit_2m">Compromiso de retirada en 2 meses + pronto pago</button>
+    </div>
+    <div class="controls-grid">
+      <div class="ctrl-box">
+        <label class="title-lbl" for="unitsInput">Comunidad y Peritaje de Rampa</label>
+        <div style="margin-bottom:10px;">
+          N.&ordm; de viviendas / cuotas:
+          <input class="num-input" id="unitsInput" type="number" min="1" max="500" value="12">
+        </div>
+        <div style="font-weight:600; margin-bottom:6px;">Dictamen t&eacute;cnico sobre la rampa del garaje:</div>
+        <div class="pill-row" id="rampToggle">
+          <button class="btn active" type="button" data-ramp="leve">Obra menor (Leve)</button>
+          <button class="btn" type="button" data-ramp="grave_general">Obra mayor (Grave)</button>
+        </div>
+      </div>
+
+      <div class="ctrl-box">
+        <label class="title-lbl">Restauraci&oacute;n del retranqueo (Art. 400.1-3)</label>
+        <label class="chk-lbl"><input type="radio" name="bStage" value="1.0"> Sin restauraci&oacute;n previa (100%)</label>
+        <label class="chk-lbl"><input type="radio" name="bStage" value="0.10"> Retirado antes de incoar expediente (queda al 10%)</label>
+        <label class="chk-lbl"><input type="radio" name="bStage" value="0.25" checked> Retirado antes de resoluci&oacute;n firme (queda al 25%)</label>
+      </div>
+
+      <div class="ctrl-box">
+        <label class="title-lbl">Bonificaciones acumulables (Art. 400.4-8)</label>
+        <label class="chk-lbl"><input type="checkbox" id="bRecon" checked> Reconocer hechos (-20%)</label>
+        <label class="chk-lbl"><input type="checkbox" id="bPago" checked> Pago voluntario antes de resoluci&oacute;n (-20%)</label>
+        <label class="chk-lbl"><input type="checkbox" id="bComp"> Compromiso ejecuci&oacute;n en 2 meses (-40%)</label>
+        <div id="factorSummary" style="margin-top:8px; color:#065f46; font-weight:700;"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="worksList"></section>
+
+  <section class="panel">
+    <h2>2. Hoja de Ruta Recomendada para el Orden del D&iacute;a de la Junta</h2>
+    <ol class="roadmap">
+      <li><strong>Saneamiento y tanquilla (obra obligatoria):</strong> No precisa votaci&oacute;n para ejecutarse (<em>Art. 10.1.a LPH</em>), pero la Junta debe aprobar la derrama de reparto (<em>Art. 10.2.a LPH</em>) y solicitar ampliaci&oacute;n de los 5 d&iacute;as al Ayuntamiento (<em>Art. 32 LPACAP</em>).</li>
+      <li><strong>Retirada inmediata del kiosko de madera:</strong> Al ocupar zona de retranqueo trasera no es legalizable. Acordar su desmontaje antes de que la sanci&oacute;n sea firme reduce la multa al <strong>25%</strong> (<em>Art. 400.2 LSENPC</em>).</li>
+      <li><strong>Escrito de alegaciones t&eacute;cnico-jur&iacute;dicas:</strong> Solicitar el archivo del saneamiento (<em>Art. 331.4</em>) y pasillos (<em>Art. 333.1.c</em>), rebajar la fachada a leve (<em>Art. 373.a</em>), aportar informe de obra menor en la rampa y aplicar el tipo espec&iacute;fico <em>Art. 381.b</em> al kiosko (m&aacute;ximo 80.000 EUR en lugar de 150.000 EUR).</li>
+      <li><strong>Provisi&oacute;n de fondos y derrama:</strong> Aprobar la provisi&oacute;n calculada arriba (con reducciones acumuladas del <em>Art. 400.8 LSENPC</em>) para evitar recargos y apremio.</li>
+    </ol>
+  </section>
+
+  <section class="panel">
+    <details>
+      <summary>3. Recordatorio sobre la Orden de Ejecuci&oacute;n del Alcalde (Pregunta 1)</summary>
+      <div id="q1Board"></div>
+    </details>
+  </section>
+
+  <footer>
+    Calculadora generada a partir de <code>tarea5_results.json</code> | Normativa: Ley 4/2017 LSENPC, Decreto 182/2018 RIPLUC, RDL 7/2015, Ley 49/1960 LPH.<br>
+    Asistencia computacional y redacci&oacute;n t&eacute;cnica: <strong>Google DeepMind (Antigravity / Gemini)</strong>.
+  </footer>
+</div>
+
+<script>
+const EMBEDDED_DATA = {"case_id": "tarea_5_canarias_urbanismo", "normativa_base": ["Ley 4/2017 LSENPC (Canarias)", "Decreto 182/2018 RIPLUC (Canarias)", "Ley 7/2015 LMC (Canarias)", "RDL 7/2015 TRLSRU (Estatal)", "Ley 49/1960 LPH (Estatal)", "Ley 7/1985 LBRL (Estatal)"], "q1_orden_ejecucion": {"competencia": [{"aspecto": "si_regimen_comun", "base": "LSENPC Arts. 268.1, 269.5, 272.1-2, 274; RIPLUC Arts. 50-53; LBRL Arts. 21.1.m, 21.1.s, 25.2.a/j; LMC Art. 31"}, {"aspecto": "matiz_gran_poblacion", "base": "LBRL Art. 127.1 (en gran poblacion corresponde a la Junta de Gobierno Local salvo delegacion o urgencia)"}, {"aspecto": "matiz_plazo_5_dias", "base": "RIPLUC Art. 52.1 y LPACAP Art. 32 (5 dias es exiguo para reconstruir tanquilla; procede pedir ampliacion sin suspender ejecutividad)"}], "consecuencias_incumplimiento": [{"articulo": "LSENPC Art. 272.3.a; LPACAP Arts. 101-102", "descripcion": "A costa de la Comunidad por via de apremio", "tipo": "ejecucion_subsidiaria"}, {"articulo": "LSENPC Art. 272.3.b; LPACAP Art. 103", "descripcion": "Hasta 10 multas mensuales, maximo 10 pct coste estimado cada una", "tipo": "multas_coercitivas"}, {"articulo": "LSENPC Art. 272.3 y Arts. 262-264", "descripcion": "Regimen subsidiario de sustitucion del propietario", "tipo": "ejecucion_por_sustitucion"}, {"articulo": "LSENPC Arts. 372.2 y 373.a", "descripcion": "Multa de 60 a 6.000 EUR por incumplir orden de ejecucion", "tipo": "sancion_urbanistica_leve"}, {"articulo": "LPH Art. 10.2.b", "descripcion": "Propietarios que se opongan o demoren responden individualmente", "tipo": "responsabilidad_individual_comunero"}, {"articulo": "CC Arts. 1902, 1907; LSENPC Art. 404", "descripcion": "Danos a vecinos y a la red municipal", "tipo": "danos_y_perjuicios"}], "obligatoriedad": "Obligatorio: TRLSRU Arts. 15.1.b, 17.3, 17.4 (limite 50 pct), 17.5.b; LSENPC Arts. 268.1, 272.1; LPH Art. 10.1.a; LPACAP Arts. 38, 39.1, 98"}, "schema_version": "1.0", "works": [{"error_ayuntamiento": "Actuacion exenta por orden de ejecucion (Art. 331.4 LSENPC); en todo caso seria leve, nunca grave", "id": "reparacion_saneamiento", "junta": {"articulo": "LPH Art. 10.1.a y 20.c (la Junta solo fija derrama y pago ex Art. 10.2.a)", "requerimiento": "no_requiere_para_aprobar_obra"}, "titulo_habilitante": {"articulo": "art_331_4_orden_ejecucion", "tipo": "exenta_sin_licencia_ni_comunicacion"}, "worlds": [{"calificacion": "atipica_exenta", "escala_max_eur": 0, "escala_min_eur": 0, "fundamento": "art_331_4_orden_ejecucion", "mitad_inf_max_eur": 0, "mitad_inf_min_eur": 0, "proof_tree": {"children": [{"children": [{"children": [], "kind": "fact", "label": "bajo_orden_ejecucion(reparacion_saneamiento)", "predicate": "bajo_orden_ejecucion/1"}], "kind": "rule", "label": "exenta_titulo_urbanistico(reparacion_saneamiento,art_331_4_orden_ejecucion)", "predicate": "exenta_titulo_urbanistico/2"}], "kind": "rule", "label": "calificacion_y_multa(reparacion_saneamiento,atipica_exenta,0,0,0,0,art_331_4_orden_ejecucion)", "predicate": "calificacion_y_multa/7"}, "world_index": 1}]}, {"error_ayuntamiento": "Acabado interior exento (Art. 333.1.c LSENPC); en interpretacion estricta seria leve", "id": "pintado_pasillos", "junta": {"articulo": "LPH Art. 17 (obras voluntarias anadidas al margen de la orden)", "requerimiento": "si_requiere_acuerdo_previo"}, "titulo_habilitante": {"articulo": "art_333_1_c_acabados_interiores", "tipo": "exenta_sin_licencia_ni_comunicacion"}, "worlds": [{"calificacion": "atipica_exenta", "escala_max_eur": 0, "escala_min_eur": 0, "fundamento": "art_333_1_c_acabados_interiores", "mitad_inf_max_eur": 0, "mitad_inf_min_eur": 0, "proof_tree": {"children": [{"children": [{"children": [], "kind": "fact", "label": "acabado_interior_no_protegido(pintado_pasillos)", "predicate": "acabado_interior_no_protegido/1"}, {"children": [], "kind": "fact", "label": "edificio_no_catalogado(edificio_comunidad)", "predicate": "edificio_no_catalogado/1"}, {"children": [], "kind": "negation", "label": "not bajo_orden_ejecucion(pintado_pasillos)", "predicate": "bajo_orden_ejecucion/1"}], "kind": "rule", "label": "exenta_titulo_urbanistico(pintado_pasillos,art_333_1_c_acabados_interiores)", "predicate": "exenta_titulo_urbanistico/2"}], "kind": "rule", "label": "calificacion_y_multa(pintado_pasillos,atipica_exenta,0,0,0,0,art_333_1_c_acabados_interiores)", "predicate": "calificacion_y_multa/7"}, "world_index": 1}]}, {"error_ayuntamiento": "Si hay infraccion por omitir comunicacion previa (Art. 332.1.b), pero es obra menor -> LEVE (Art. 372.3.a in fine)", "id": "pintado_fachada_trasera", "junta": {"articulo": "LPH Art. 17 (obras voluntarias anadidas al margen de la orden)", "requerimiento": "si_requiere_acuerdo_previo"}, "titulo_habilitante": {"articulo": "art_332_1_a_y_b", "tipo": "comunicacion_previa"}, "worlds": [{"calificacion": "leve", "escala_max_eur": 6000, "escala_min_eur": 60, "fundamento": "art_372_3_a_in_fine_y_373_a", "mitad_inf_max_eur": 3030, "mitad_inf_min_eur": 60, "proof_tree": {"children": [{"children": [], "kind": "fact", "label": "obra_menor(pintado_fachada_trasera)", "predicate": "obra_menor/1"}, {"children": [{"children": [], "kind": "negation", "label": "not incumple_retranqueo(pintado_fachada_trasera)", "predicate": "incumple_retranqueo/1"}], "kind": "negation", "label": "not tipo_especifico_art_381_b(pintado_fachada_trasera)", "predicate": "tipo_especifico_art_381_b/1"}, {"children": [], "kind": "negation", "label": "not exenta_titulo_urbanistico(pintado_fachada_trasera,_)", "predicate": "exenta_titulo_urbanistico/2"}], "kind": "rule", "label": "calificacion_y_multa(pintado_fachada_trasera,leve,60,6000,60,3030,art_372_3_a_in_fine_y_373_a)", "predicate": "calificacion_y_multa/7"}, "world_index": 1}]}, {"error_ayuntamiento": "No es automaticamente grave: exige informe tecnico que acredite obra mayor (Art. 2.g); si es obra menor -> LEVE", "id": "modificacion_rampa", "junta": {"articulo": "LPH Art. 17 (obras voluntarias anadidas al margen de la orden)", "requerimiento": "si_requiere_acuerdo_previo"}, "titulo_habilitante": {"articulo": "art_332_1_a_o_330_1_f_k", "tipo": "comunicacion_previa_o_licencia_si_afecta_rasante"}, "worlds": [{"calificacion": "grave_general", "escala_max_eur": 150000, "escala_min_eur": 6001, "fundamento": "art_372_3_a_y_373_b", "mitad_inf_max_eur": 78000, "mitad_inf_min_eur": 6001, "proof_tree": {"children": [{"children": [{"children": [{"children": [], "kind": "assumption", "label": "assume obra_mayor(modificacion_rampa)", "predicate": "obra_mayor/1"}], "kind": "negation", "label": "not obra_menor(modificacion_rampa)", "predicate": "obra_menor/1"}], "kind": "rule", "label": "obra_mayor(modificacion_rampa)", "predicate": "obra_mayor/1"}, {"children": [{"children": [], "kind": "negation", "label": "not incumple_retranqueo(modificacion_rampa)", "predicate": "incumple_retranqueo/1"}], "kind": "negation", "label": "not tipo_especifico_art_381_b(modificacion_rampa)", "predicate": "tipo_especifico_art_381_b/1"}, {"children": [], "kind": "negation", "label": "not exenta_titulo_urbanistico(modificacion_rampa,_)", "predicate": "exenta_titulo_urbanistico/2"}], "kind": "rule", "label": "calificacion_y_multa(modificacion_rampa,grave_general,6001,150000,6001,78000,art_372_3_a_y_373_b)", "predicate": "calificacion_y_multa/7"}, "world_index": 1}, {"calificacion": "leve", "escala_max_eur": 6000, "escala_min_eur": 60, "fundamento": "art_372_3_a_in_fine_y_373_a", "mitad_inf_max_eur": 3030, "mitad_inf_min_eur": 60, "proof_tree": {"children": [{"children": [{"children": [{"children": [], "kind": "assumption", "label": "assume obra_menor(modificacion_rampa)", "predicate": "obra_menor/1"}], "kind": "negation", "label": "not obra_mayor(modificacion_rampa)", "predicate": "obra_mayor/1"}], "kind": "rule", "label": "obra_menor(modificacion_rampa)", "predicate": "obra_menor/1"}, {"children": [{"children": [], "kind": "negation", "label": "not incumple_retranqueo(modificacion_rampa)", "predicate": "incumple_retranqueo/1"}], "kind": "negation", "label": "not tipo_especifico_art_381_b(modificacion_rampa)", "predicate": "tipo_especifico_art_381_b/1"}, {"children": [], "kind": "negation", "label": "not exenta_titulo_urbanistico(modificacion_rampa,_)", "predicate": "exenta_titulo_urbanistico/2"}], "kind": "rule", "label": "calificacion_y_multa(modificacion_rampa,leve,60,6000,60,3030,art_372_3_a_in_fine_y_373_a)", "predicate": "calificacion_y_multa/7"}, "world_index": 2}]}, {"error_ayuntamiento": "Es grave, pero debe tipificarse por el tipo especifico del Art. 381.b (3.000-80.000 EUR) y no por el Art. 373.b (Arts. 374 y 394.2)", "id": "kiosko_retranqueo", "junta": {"articulo": "LPH Art. 17 (obras voluntarias anadidas al margen de la orden)", "requerimiento": "si_requiere_acuerdo_previo"}, "titulo_habilitante": {"articulo": "art_330_1_c_d_y_trlsru_11_4_lic", "tipo": "licencia_urbanistica"}, "worlds": [{"calificacion": "grave_especifica", "escala_max_eur": 80000, "escala_min_eur": 3000, "fundamento": "art_381_b_lex_specialis", "mitad_inf_max_eur": 41500, "mitad_inf_min_eur": 3000, "proof_tree": {"children": [{"children": [{"children": [], "kind": "fact", "label": "incumple_retranqueo(kiosko_retranqueo)", "predicate": "incumple_retranqueo/1"}, {"children": [], "kind": "fact", "label": "no_legalizable(kiosko_retranqueo)", "predicate": "no_legalizable/1"}], "kind": "rule", "label": "tipo_especifico_art_381_b(kiosko_retranqueo)", "predicate": "tipo_especifico_art_381_b/1"}, {"children": [], "kind": "negation", "label": "not exenta_titulo_urbanistico(kiosko_retranqueo,_)", "predicate": "exenta_titulo_urbanistico/2"}], "kind": "rule", "label": "calificacion_y_multa(kiosko_retranqueo,grave_especifica,3000,80000,3000,41500,art_381_b_lex_specialis)", "predicate": "calificacion_y_multa/7"}, "world_index": 1}]}]};
+
+const BOARD_COPY = {
+  reparacion_saneamiento: {
+    title: "1. Reparacion de saneamiento y tanquilla interior",
+    permit: "Exenta de licencia y comunicacion (amparada por la orden del Alcalde, Art. 331.4 LSENPC)",
+    junta: "Obra obligatoria sin acuerdo previo (Art. 10.1.a LPH). La Junta solo aprueba la derrama (Art. 10.2.a LPH).",
+    action: "Solicitar el ARCHIVO de esta imputacion por estar ordenada por el propio Ayuntamiento y pedir ampliacion de plazo si los 5 dias son insuficientes."
+  },
+  pintado_pasillos: {
+    title: "2a. Pintado de pasillos interiores",
+    permit: "Exenta como sustitucion de acabados interiores en edificio no protegido (Art. 333.1.c LSENPC)",
+    junta: "Requerira ratificacion en Junta por no ser obra urgente ni ordenada (Art. 17 LPH).",
+    action: "Solicitar el ARCHIVO (acabado interior exento); subsidiariamente, seria falta leve minima (nunca grave)."
+  },
+  pintado_fachada_trasera: {
+    title: "2b. Pintado de fachada trasera",
+    permit: "Requeriria comunicacion previa por ser obra exterior menor sin alterar fachada general (Art. 332.1.b LSENPC)",
+    junta: "Requerira ratificacion de la Junta (Art. 17 LPH).",
+    action: "Alegar recalificacion a INFRACCION LEVE (Art. 372.3.a in fine / 373.a: 60 a 6.000 EUR) y solicitar comunicacion previa o legalizacion."
+  },
+  modificacion_rampa: {
+    title: "3. Modificacion parcial de rampa de acceso al garaje",
+    permit: "Comunicacion previa (Art. 332.1.a) o licencia si afecta a rasante/via publica o estructura (Art. 330.1)",
+    junta: "Requerira acuerdo de Junta (Art. 17 LPH).",
+    action: "Encargar informe tecnico: si solo fue reperfilado superficial sin tocar estructura ni seguridad CTE, exigir calificacion LEVE; si afecta estructura/CTE, sera GRAVE."
+  },
+  kiosko_retranqueo: {
+    title: "4. Nuevo kiosko de madera en zona de retranqueo trasera",
+    permit: "Requeriria licencia urbanistica (Art. 330.1.c/d LSENPC), pero es ILEGALIZABLE por invadir retranqueo",
+    junta: "Requerira acuerdo de Junta (Art. 17 LPH), inviable urbanisticamente.",
+    action: "Desmontar y retirar el kiosko ANTES de la firmeza de la sancion (baja la multa al 25% por Art. 400.2) y exigir aplicacion del tipo especifico Art. 381.b (3.000-80.000 EUR)."
+  }
+};
+
+const CAL_BADGE = {
+  atipica_exenta: "Sin multa (Exenta)",
+  leve: "Infraccion LEVE",
+  grave_especifica: "Infraccion GRAVE especifica (Art. 381.b)",
+  grave_general: "Infraccion GRAVE general (Art. 373.b)"
+};
+
+let currentData = EMBEDDED_DATA;
+let rampWorld = "leve";
+
+function eur(n) {
+  return Number(n).toLocaleString("es-ES") + " EUR";
+}
+
+function getWorld(work) {
+  if (work.id === "modificacion_rampa") {
+    return work.worlds.find(w => w.calificacion === rampWorld) || work.worlds[0];
+  }
+  return work.worlds[0];
+}
+
+function getReduction() {
+  const stageEl = document.querySelector('input[name="bStage"]:checked');
+  const stage = stageEl ? parseFloat(stageEl.value) : 1.0;
+  let pct = 0;
+  if (document.getElementById("bRecon").checked) pct += 0.20;
+  if (document.getElementById("bPago").checked) pct += 0.20;
+  if (document.getElementById("bComp").checked) pct += 0.40;
+  return { stage, pct, factor: stage * (1 - pct) };
+}
+
+function renderBoard() {
+  const red = getReduction();
+  const units = Math.max(1, parseInt(document.getElementById("unitsInput").value || "12", 10));
+
+  let sumMin = 0, sumMax = 0, halfMin = 0, halfMax = 0;
+  currentData.works.forEach(work => {
+    const w = getWorld(work);
+    sumMin += w.escala_min_eur;
+    sumMax += w.escala_max_eur;
+    halfMin += w.mitad_inf_min_eur;
+    halfMax += w.mitad_inf_max_eur;
+  });
+
+  const muniMin = 4 * 6001;
+  const muniMax = 4 * 150000;
+  const provMin = Math.round(halfMin * red.factor);
+  const provMax = Math.round(halfMax * red.factor);
+  const provMid = Math.round((provMin + provMax) / 2);
+  const perUnitMin = Math.round(provMin / units);
+  const perUnitMax = Math.round(provMax / units);
+  const perUnitMid = Math.round(provMid / units);
+
+  document.getElementById("factorSummary").textContent =
+    "Factor neto aplicable: " + (red.factor * 100).toFixed(1) + "% (" +
+    Math.round(red.stage * 100) + "% x " + Math.round((1 - red.pct) * 100) + "%)";
+
+  document.getElementById("kpiGrid").innerHTML = `
+    <div class="kpi">
+      <div class="kpi-label">Reclamacion municipal inicial</div>
+      <div class="kpi-val" style="color:#991b1b;">${eur(muniMin)} - ${eur(muniMax)}</div>
+      <div class="kpi-note">4 faltas graves por el tipo general (Art. 373.b)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Escala legal depurada</div>
+      <div class="kpi-val" style="color:#1e40af;">${eur(sumMin)} - ${eur(sumMax)}</div>
+      <div class="kpi-note">Rampa: ${rampWorld === "leve" ? "Obra menor (Leve)" : "Obra mayor (Grave)"}</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Prevision habitual (Art. 398.2)</div>
+      <div class="kpi-val">${eur(halfMin)} - ${eur(halfMax)}</div>
+      <div class="kpi-note">Mitad inferior (sin agravantes ni atenuantes)</div>
+    </div>
+    <div class="kpi" style="border-color:#10b981; background:#f0fdf4;">
+      <div class="kpi-label" style="color:#065f46;">Provision con Art. 400 / Derrama (${units} viv.)</div>
+      <div class="kpi-val" style="color:#065f46;">${eur(provMin)} - ${eur(provMax)}</div>
+      <div class="kpi-note" style="color:#065f46;"><strong>Derrama aprox.: ${eur(perUnitMin)} - ${eur(perUnitMax)} / viv.</strong> (media ${eur(perUnitMid)})</div>
+    </div>
+  `;
+
+  const list = document.getElementById("worksList");
+  list.innerHTML = "";
+  currentData.works.forEach(work => {
+    const w = getWorld(work);
+    const copy = BOARD_COPY[work.id] || { title: work.id, permit: "", junta: "", action: "" };
+    const rLow = Math.round(w.mitad_inf_min_eur * red.factor);
+    const rHigh = Math.round(w.mitad_inf_max_eur * red.factor);
+
+    const card = document.createElement("div");
+    card.className = "work-card";
+    card.innerHTML = `
+      <div class="work-top">
+        <div>
+          <div class="work-name">${copy.title}</div>
+          <div class="work-sub">${copy.permit}</div>
+        </div>
+        <div class="badges">
+          <span class="badge b-${w.calificacion}">${CAL_BADGE[w.calificacion] || w.calificacion}</span>
+        </div>
+      </div>
+      <div class="cols-3">
+        <div class="info-cell">
+          <strong>Acuerdo de Junta (LPH)</strong>
+          <div>${copy.junta}</div>
+        </div>
+        <div class="info-cell">
+          <strong>Escala legal y mitad inferior</strong>
+          <div>Escala: <strong>${eur(w.escala_min_eur)} - ${eur(w.escala_max_eur)}</strong></div>
+          <div>Mitad inf. (Art. 398.2): <strong>${eur(w.mitad_inf_min_eur)} - ${eur(w.mitad_inf_max_eur)}</strong></div>
+        </div>
+        <div class="info-cell">
+          <strong>Provision estimada (Art. 400)</strong>
+          <div style="font-size:0.98rem; font-weight:800; color:#065f46;">${eur(rLow)} - ${eur(rHigh)}</div>
+          <div>Por vivienda (${units}): ${eur(Math.round(rLow/units))} - ${eur(Math.round(rHigh/units))}</div>
+        </div>
+      </div>
+      <div class="err-note"><strong>Por que yerra el Ayuntamiento:</strong> ${work.error_ayuntamiento}</div>
+      <div class="action-box"><strong>Decision recomendada para la Junta:</strong> ${copy.action}</div>
+    `;
+    list.appendChild(card);
+  });
+
+  const q1 = currentData.q1_orden_ejecucion;
+  document.getElementById("q1Board").innerHTML = `
+    <p style="font-size:0.88rem; margin:8px 0;"><strong>Obligatoriedad:</strong> ${q1.obligatoriedad}</p>
+    <ul class="q1-list">
+      ${q1.consecuencias_incumplimiento.map(c => `<li><strong>${c.tipo}:</strong> ${c.descripcion} <em>(${c.articulo})</em></li>`).join("")}
+    </ul>
+  `;
+}
+
+document.getElementById("rampToggle").addEventListener("click", ev => {
+  const btn = ev.target.closest("button[data-ramp]");
+  if (!btn) return;
+  rampWorld = btn.dataset.ramp;
+  document.querySelectorAll("#rampToggle .btn").forEach(b => b.classList.toggle("active", b === btn));
+  renderBoard();
+});
+
+document.querySelectorAll(".preset-bar .btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".preset-bar .btn").forEach(b => b.classList.toggle("active", b === btn));
+    const p = btn.dataset.preset;
+    if (p === "recommended") {
+      document.querySelector('input[name="bStage"][value="0.25"]').checked = true;
+      document.getElementById("bRecon").checked = true;
+      document.getElementById("bPago").checked = true;
+      document.getElementById("bComp").checked = false;
+    } else if (p === "defend_only") {
+      document.querySelector('input[name="bStage"][value="1.0"]').checked = true;
+      document.getElementById("bRecon").checked = false;
+      document.getElementById("bPago").checked = false;
+      document.getElementById("bComp").checked = false;
+    } else if (p === "commit_2m") {
+      document.querySelector('input[name="bStage"][value="1.0"]').checked = true;
+      document.getElementById("bRecon").checked = true;
+      document.getElementById("bPago").checked = true;
+      document.getElementById("bComp").checked = true;
+    }
+    renderBoard();
+  });
+});
+
+document.getElementById("unitsInput").addEventListener("input", renderBoard);
+document.querySelectorAll('input[name="bStage"], #bRecon, #bPago, #bComp')
+  .forEach(el => el.addEventListener("change", renderBoard));
+
+if (location.protocol.startsWith("http")) {
+  fetch("../tarea5_results.json")
+    .then(r => (r.ok ? r.json() : null))
+    .then(j => {
+      if (j && j.works) {
+        currentData = j;
+        renderBoard();
+      }
+    })
+    .catch(() => {});
+}
+
+renderBoard();
+</script>
+</body>
+</html>
