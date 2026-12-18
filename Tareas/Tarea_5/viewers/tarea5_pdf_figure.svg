@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1216" viewBox="0 0 900 1216" style="max-width:100%; height:auto; background:#FFFFFF; font-family: Arial, Helvetica, sans-serif;">
+<rect x="0" y="0" width="900" height="1216" fill="#FFFFFF"/>
+<rect x="28" y="18" width="844" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="44" y="43" font-size="17" font-weight="700" fill="#0F172A">Tarea 5: Calificacion Urbanistica y Regimen Sancionador (Canarias)</text>
+<text x="44" y="65" font-size="11.2" fill="#475569">Ley 4/2017 LSENPC | Decreto 182/2018 RIPLUC | RDL 7/2015 | Ley 49/1960 LPH  [Fuente: s(CASP) JSON]</text>
+<text x="32" y="102" font-size="13" font-weight="700" fill="#0F172A">A. Diagnostico por Actuacion y Comparativa de Multas (Ayuntamiento vs. LSENPC)</text>
+<text x="32" y="118" font-size="9.8" fill="#64748B">Barras alineadas en 0 EUR: rojo discontinuo = Ayuntamiento (hasta 150k EUR) | relleno oscuro = mitad inf. (Art. 398.2) | relleno claro = tope LSENPC</text>
+<rect x="28" y="126" width="844" height="26" rx="4" fill="#E2E8F0"/>
+<text x="40" y="143" font-size="10.8" font-weight="700" fill="#1E293B">Actuacion y Titulo Habilitante</text>
+<text x="292" y="143" font-size="10.8" font-weight="700" fill="#1E293B">Calificacion y Precepto</text>
+<text x="516.0" y="143" text-anchor="start" font-size="9.8" font-weight="700" fill="#1E293B">0</text>
+<text x="581.3" y="143" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1E293B">50k</text>
+<text x="646.7" y="143" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1E293B">100k</text>
+<text x="712.0" y="143" text-anchor="end" font-size="9.8" font-weight="700" fill="#1E293B">150k</text>
+<text x="724" y="143" font-size="10.8" font-weight="700" fill="#1E293B">Escala (EUR)</text>
+<rect x="28" y="158" width="844" height="64" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="516.0" y1="164" x2="516.0" y2="216" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="581.3" y1="164" x2="581.3" y2="216" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="646.7" y1="164" x2="646.7" y2="216" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="712.0" y1="164" x2="712.0" y2="216" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="40" y="182" font-size="11.5" font-weight="700" fill="#0F172A">1. Saneamiento interior</text>
+<text x="40" y="202" font-size="10" fill="#475569">Exenta de titulo (Art. 331.4 LSENPC)</text>
+<rect x="292" y="168" width="150" height="21" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+<text x="300" y="182" font-size="10" font-weight="700" fill="#065F46">EXENTA</text>
+<text x="292" y="205" font-size="10" fill="#334155">Art. 331.4 LSENPC</text>
+<rect x="516" y="170" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="170" width="196" height="14" rx="2" fill="none" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,2"/>
+<rect x="516" y="192" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="192" width="4" height="14" rx="2" fill="#10B981"/>
+<text x="724" y="182" font-size="10.2" font-weight="700" fill="#0F172A">Correcta: 0 EUR</text>
+<text x="724" y="203" font-size="9.8" fill="#475569">Exenta de sancion</text>
+<rect x="28" y="228" width="844" height="64" rx="5" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="516.0" y1="234" x2="516.0" y2="286" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="581.3" y1="234" x2="581.3" y2="286" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="646.7" y1="234" x2="646.7" y2="286" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="712.0" y1="234" x2="712.0" y2="286" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="40" y="252" font-size="11.5" font-weight="700" fill="#0F172A">2a. Pintado pasillos</text>
+<text x="40" y="272" font-size="10" fill="#475569">Exenta de titulo (Art. 333.1.c LSENPC)</text>
+<rect x="292" y="238" width="150" height="21" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+<text x="300" y="252" font-size="10" font-weight="700" fill="#065F46">EXENTA</text>
+<text x="292" y="275" font-size="10" fill="#334155">Art. 333.1.c LSENPC</text>
+<rect x="516" y="240" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="240" width="196" height="14" rx="2" fill="none" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,2"/>
+<rect x="516" y="262" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="262" width="4" height="14" rx="2" fill="#10B981"/>
+<text x="724" y="252" font-size="10.2" font-weight="700" fill="#0F172A">Correcta: 0 EUR</text>
+<text x="724" y="273" font-size="9.8" fill="#475569">Exenta de sancion</text>
+<rect x="28" y="298" width="844" height="64" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="516.0" y1="304" x2="516.0" y2="356" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="581.3" y1="304" x2="581.3" y2="356" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="646.7" y1="304" x2="646.7" y2="356" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="712.0" y1="304" x2="712.0" y2="356" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="40" y="322" font-size="11.5" font-weight="700" fill="#0F172A">2b. Pintado fachada trasera</text>
+<text x="40" y="342" font-size="10" fill="#475569">Comunicacion previa (Art. 332.1.a/b LSENPC)</text>
+<rect x="292" y="308" width="150" height="21" rx="4" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="300" y="322" font-size="10" font-weight="700" fill="#92400E">LEVE</text>
+<text x="292" y="345" font-size="10" fill="#334155">Arts. 372.3.a y 373.a</text>
+<rect x="516" y="310" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="310" width="196" height="14" rx="2" fill="none" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,2"/>
+<rect x="516" y="332" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="332" width="7.8" height="14" rx="2" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/>
+<rect x="516" y="332" width="4.0" height="14" rx="2" fill="#F59E0B"/>
+<text x="724" y="322" font-size="10.2" font-weight="700" fill="#0F172A">Escala: 60 - 6.000 EUR</text>
+<text x="724" y="343" font-size="9.8" fill="#475569">Mitad inf: 60 - 3.030</text>
+<rect x="28" y="368" width="844" height="64" rx="5" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="516.0" y1="374" x2="516.0" y2="426" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="581.3" y1="374" x2="581.3" y2="426" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="646.7" y1="374" x2="646.7" y2="426" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="712.0" y1="374" x2="712.0" y2="426" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="40" y="392" font-size="11.5" font-weight="700" fill="#0F172A">3. Rampa de garaje (Mundo B: mayor)</text>
+<text x="40" y="412" font-size="10" fill="#475569">Com. previa / Licencia (Art. 332.1.a / 330.1)</text>
+<rect x="292" y="378" width="150" height="21" rx="4" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="300" y="392" font-size="10" font-weight="700" fill="#5B21B6">GRAVE GENERAL</text>
+<text x="292" y="415" font-size="10" fill="#334155">Arts. 372.3.a y 373.b</text>
+<rect x="516" y="380" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="380" width="196" height="14" rx="2" fill="none" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,2"/>
+<rect x="516" y="402" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="402" width="196.0" height="14" rx="2" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1"/>
+<rect x="516" y="402" width="101.9" height="14" rx="2" fill="#8B5CF6"/>
+<text x="724" y="392" font-size="10.2" font-weight="700" fill="#0F172A">Escala: 6.001 - 150.000 EUR</text>
+<text x="724" y="413" font-size="9.8" fill="#475569">Mitad inf: 6.001 - 78.000</text>
+<rect x="28" y="438" width="844" height="64" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="516.0" y1="444" x2="516.0" y2="496" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="581.3" y1="444" x2="581.3" y2="496" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="646.7" y1="444" x2="646.7" y2="496" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="712.0" y1="444" x2="712.0" y2="496" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="40" y="462" font-size="11.5" font-weight="700" fill="#0F172A">3. Rampa de garaje (Mundo A: menor)</text>
+<text x="40" y="482" font-size="10" fill="#475569">Com. previa / Licencia (Art. 332.1.a / 330.1)</text>
+<rect x="292" y="448" width="150" height="21" rx="4" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="300" y="462" font-size="10" font-weight="700" fill="#92400E">LEVE</text>
+<text x="292" y="485" font-size="10" fill="#334155">Arts. 372.3.a y 373.a</text>
+<rect x="516" y="450" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="450" width="196" height="14" rx="2" fill="none" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,2"/>
+<rect x="516" y="472" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="472" width="7.8" height="14" rx="2" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/>
+<rect x="516" y="472" width="4.0" height="14" rx="2" fill="#F59E0B"/>
+<text x="724" y="462" font-size="10.2" font-weight="700" fill="#0F172A">Escala: 60 - 6.000 EUR</text>
+<text x="724" y="483" font-size="9.8" fill="#475569">Mitad inf: 60 - 3.030</text>
+<rect x="28" y="508" width="844" height="64" rx="5" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="516.0" y1="514" x2="516.0" y2="566" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="581.3" y1="514" x2="581.3" y2="566" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="646.7" y1="514" x2="646.7" y2="566" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="712.0" y1="514" x2="712.0" y2="566" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="40" y="532" font-size="11.5" font-weight="700" fill="#0F172A">4. Kiosko en retranqueo</text>
+<text x="40" y="552" font-size="10" fill="#475569">Licencia urbanistica (Art. 330.1.c/d LSENPC)</text>
+<rect x="292" y="518" width="150" height="21" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2"/>
+<text x="300" y="532" font-size="10" font-weight="700" fill="#991B1B">GRAVE ESPECIFICA</text>
+<text x="292" y="555" font-size="10" fill="#334155">Art. 381.b (374 y 394.2)</text>
+<rect x="516" y="520" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="520" width="196" height="14" rx="2" fill="none" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,2"/>
+<rect x="516" y="542" width="196" height="14" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="542" width="104.5" height="14" rx="2" fill="#FEF2F2" stroke="#DC2626" stroke-width="1"/>
+<rect x="516" y="542" width="54.2" height="14" rx="2" fill="#EF4444"/>
+<text x="724" y="532" font-size="10.2" font-weight="700" fill="#0F172A">Escala: 3.000 - 80.000 EUR</text>
+<text x="724" y="553" font-size="9.8" fill="#475569">Mitad inf: 3.000 - 41.500</text>
+<text x="32" y="602" font-size="13" font-weight="700" fill="#0F172A">B. Arboles de Justificacion s(CASP) (Derivados Directamente del JSON)</text>
+<rect x="28" y="614" width="414" height="522" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="44" y="638" font-size="12" font-weight="700" fill="#991B1B">1. Kiosko en Retranqueo (Lex Specialis Art. 381.b)</text>
+<rect x="42" y="656" width="386" height="24" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="49" y="672" font-size="9.4" font-weight="700" fill="#2563EB">[REGLA]</text>
+<text x="101" y="672" font-size="9.8" fill="#1E3A8A">calif(grave_especifica, 3000-80000 EUR)</text>
+<path d="M 50 680 L 50 698.0 L 60 698.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="60" y="686" width="368" height="24" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="67" y="702" font-size="9.4" font-weight="700" fill="#2563EB">[REGLA]</text>
+<text x="119" y="702" font-size="9.8" fill="#1E3A8A">tipo_especifico Art. 381.b (kiosko)</text>
+<path d="M 68 710 L 68 728.0 L 78 728.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="78" y="716" width="350" height="24" rx="5" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+<text x="85" y="732" font-size="9.4" font-weight="700" fill="#059669">[HECHO]</text>
+<text x="137" y="732" font-size="9.8" fill="#065F46">incumple_retranqueo(kiosko)</text>
+<path d="M 68 740 L 68 758.0 L 78 758.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="78" y="746" width="350" height="24" rx="5" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+<text x="85" y="762" font-size="9.4" font-weight="700" fill="#059669">[HECHO]</text>
+<text x="137" y="762" font-size="9.8" fill="#065F46">no_legalizable(kiosko)</text>
+<path d="M 50 770 L 50 788.0 L 60 788.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="60" y="776" width="368" height="24" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="67" y="792" font-size="9.4" font-weight="700" fill="#D97706">[NOT]</text>
+<text x="119" y="792" font-size="9.8" fill="#92400E">not exenta_titulo(kiosko)</text>
+<text x="44" y="828" font-size="11.5" font-weight="700" fill="#065F46">2. Saneamiento Interior (Exencion Art. 331.4)</text>
+<rect x="42" y="840" width="386" height="24" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="49" y="856" font-size="9.4" font-weight="700" fill="#2563EB">[REGLA]</text>
+<text x="101" y="856" font-size="9.8" fill="#1E3A8A">calif(atipica_exenta, 0-0 EUR)</text>
+<path d="M 50 864 L 50 882.0 L 60 882.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="60" y="870" width="368" height="24" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="67" y="886" font-size="9.4" font-weight="700" fill="#2563EB">[REGLA]</text>
+<text x="119" y="886" font-size="9.8" fill="#1E3A8A">exenta_titulo(saneamiento, Art. 331.4)</text>
+<path d="M 68 894 L 68 912.0 L 78 912.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="78" y="900" width="350" height="24" rx="5" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+<text x="85" y="916" font-size="9.4" font-weight="700" fill="#059669">[HECHO]</text>
+<text x="137" y="916" font-size="9.8" fill="#065F46">bajo_orden_ejecucion(saneamiento)</text>
+<rect x="458" y="614" width="414" height="522" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="474" y="638" font-size="12" font-weight="700" fill="#5B21B6">3. Rampa de Garaje (Bifurcacion Dual s(CASP))</text>
+<text x="474" y="656" font-size="10.5" font-weight="700" fill="#5B21B6">Mundo B: Obra Mayor (Art. 373.b)</text>
+<rect x="472" y="668" width="386" height="24" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="479" y="684" font-size="9.4" font-weight="700" fill="#2563EB">[REGLA]</text>
+<text x="531" y="684" font-size="9.8" fill="#1E3A8A">calif(grave_general, 6001-150000 EUR)</text>
+<path d="M 480 692 L 480 710.0 L 490 710.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="490" y="698" width="368" height="24" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="497" y="714" font-size="9.4" font-weight="700" fill="#2563EB">[REGLA]</text>
+<text x="549" y="714" font-size="9.8" fill="#1E3A8A">obra_mayor(rampa)</text>
+<path d="M 498 722 L 498 740.0 L 508 740.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="508" y="728" width="350" height="24" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="515" y="744" font-size="9.4" font-weight="700" fill="#D97706">[NOT]</text>
+<text x="567" y="744" font-size="9.8" fill="#92400E">not obra_menor(rampa)</text>
+<path d="M 516 752 L 516 770.0 L 526 770.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="526" y="758" width="332" height="24" rx="5" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="533" y="774" font-size="9.4" font-weight="700" fill="#7C3AED">[CHS]</text>
+<text x="585" y="774" font-size="9.8" fill="#5B21B6">assume obra_mayor(rampa)</text>
+<path d="M 480 782 L 480 800.0 L 490 800.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="490" y="788" width="368" height="24" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="497" y="804" font-size="9.4" font-weight="700" fill="#D97706">[NOT]</text>
+<text x="549" y="804" font-size="9.8" fill="#92400E">not tipo_especifico_381.b(rampa)</text>
+<path d="M 498 812 L 498 830.0 L 508 830.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="508" y="818" width="350" height="24" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="515" y="834" font-size="9.4" font-weight="700" fill="#D97706">[NOT]</text>
+<text x="567" y="834" font-size="9.8" fill="#92400E">not incumple_retranqueo(rampa)</text>
+<path d="M 480 842 L 480 860.0 L 490 860.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="490" y="848" width="368" height="24" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="497" y="864" font-size="9.4" font-weight="700" fill="#D97706">[NOT]</text>
+<text x="549" y="864" font-size="9.8" fill="#92400E">not exenta_titulo(rampa)</text>
+<text x="474" y="900" font-size="10.5" font-weight="700" fill="#92400E">Mundo A: Obra Menor (Art. 373.a)</text>
+<rect x="472" y="912" width="386" height="24" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="479" y="928" font-size="9.4" font-weight="700" fill="#2563EB">[REGLA]</text>
+<text x="531" y="928" font-size="9.8" fill="#1E3A8A">calif(leve, 60-6000 EUR)</text>
+<path d="M 480 936 L 480 954.0 L 490 954.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="490" y="942" width="368" height="24" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="497" y="958" font-size="9.4" font-weight="700" fill="#2563EB">[REGLA]</text>
+<text x="549" y="958" font-size="9.8" fill="#1E3A8A">obra_menor(rampa)</text>
+<path d="M 498 966 L 498 984.0 L 508 984.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="508" y="972" width="350" height="24" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="515" y="988" font-size="9.4" font-weight="700" fill="#D97706">[NOT]</text>
+<text x="567" y="988" font-size="9.8" fill="#92400E">not obra_mayor(rampa)</text>
+<path d="M 516 996 L 516 1014.0 L 526 1014.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="526" y="1002" width="332" height="24" rx="5" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="533" y="1018" font-size="9.4" font-weight="700" fill="#7C3AED">[CHS]</text>
+<text x="585" y="1018" font-size="9.8" fill="#5B21B6">assume obra_menor(rampa)</text>
+<path d="M 480 1026 L 480 1044.0 L 490 1044.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="490" y="1032" width="368" height="24" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="497" y="1048" font-size="9.4" font-weight="700" fill="#D97706">[NOT]</text>
+<text x="549" y="1048" font-size="9.8" fill="#92400E">not tipo_especifico_381.b(rampa)</text>
+<path d="M 498 1056 L 498 1074.0 L 508 1074.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="508" y="1062" width="350" height="24" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="515" y="1078" font-size="9.4" font-weight="700" fill="#D97706">[NOT]</text>
+<text x="567" y="1078" font-size="9.8" fill="#92400E">not incumple_retranqueo(rampa)</text>
+<path d="M 480 1086 L 480 1104.0 L 490 1104.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="490" y="1092" width="368" height="24" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+<text x="497" y="1108" font-size="9.4" font-weight="700" fill="#D97706">[NOT]</text>
+<text x="549" y="1108" font-size="9.8" fill="#92400E">not exenta_titulo(rampa)</text>
+<rect x="28" y="1150" width="844" height="48" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="44" y="1162" width="46" height="22" rx="4" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.1"/>
+<text x="51" y="1177" font-size="9.5" font-weight="700" fill="#2563EB">REGLA</text>
+<text x="98" y="1177" font-size="10.2" fill="#334155">Regla legal</text>
+<rect x="185" y="1162" width="46" height="22" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1.1"/>
+<text x="192" y="1177" font-size="9.5" font-weight="700" fill="#059669">HECHO</text>
+<text x="239" y="1177" font-size="10.2" fill="#334155">Hecho probado</text>
+<rect x="345" y="1162" width="46" height="22" rx="4" fill="#FFFBEB" stroke="#D97706" stroke-width="1.1"/>
+<text x="352" y="1177" font-size="9.5" font-weight="700" fill="#D97706">NOT</text>
+<text x="399" y="1177" font-size="10.2" fill="#334155">Negacion (not)</text>
+<rect x="505" y="1162" width="46" height="22" rx="4" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.1"/>
+<text x="512" y="1177" font-size="9.5" font-weight="700" fill="#7C3AED">CHS</text>
+<text x="559" y="1177" font-size="10.2" fill="#334155">Supuesto dual (chs)</text>
+<text x="688" y="1177" font-size="9.5" fill="#64748B">Generado desde tarea5_results.json</text>
+</svg>
