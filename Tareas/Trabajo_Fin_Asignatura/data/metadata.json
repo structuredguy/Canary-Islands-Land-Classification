@@ -1,0 +1,94 @@
+{
+  "aoi_name": "El Fraile (Arona, Tenerife)",
+  "layer_name": "vlm_gemini_v3_3cls_fs_strict_p90",
+  "generated_utc": "2026-12-20 08:19 UTC",
+  "total_detections": 191,
+  "stage0_catastro_sr_count": 363,
+  "auto_filtered_pools_hsv": 5,
+  "models_used": [
+    "gemini-3.5-flash-lite",
+    "hsv_pool_filter"
+  ],
+  "class_counts": {
+    "almacen_o_cobertizo": 61,
+    "no_edificacion_fp": 63,
+    "vivienda": 67
+  },
+  "class_areas_m2": {
+    "almacen_o_cobertizo": 6844.4,
+    "no_edificacion_fp": 7853.7,
+    "vivienda": 13519.5
+  },
+  "pool_near_25m_by_class": {
+    "almacen_o_cobertizo": 8,
+    "no_edificacion_fp": 17,
+    "vivienda": 40
+  },
+  "zoning_matrix": {
+    "SRPA-1": {
+      "almacen_o_cobertizo": 59,
+      "no_edificacion_fp": 58,
+      "vivienda": 61
+    },
+    "SRPI": {
+      "almacen_o_cobertizo": 1,
+      "no_edificacion_fp": 3,
+      "vivienda": 1
+    },
+    "SRPT": {
+      "almacen_o_cobertizo": 1,
+      "no_edificacion_fp": 2,
+      "vivienda": 5
+    }
+  },
+  "bounds_swne": [
+    28.017493,
+    -16.670063,
+    28.031422,
+    -16.646186
+  ],
+  "featured_cases": [
+    {
+      "det_id": 168,
+      "vlm_class": "almacen_o_cobertizo",
+      "area_m2": 31.7,
+      "label": "ID 168 - almacen_o_cobertizo (32 m2)"
+    },
+    {
+      "det_id": 93,
+      "vlm_class": "vivienda",
+      "area_m2": 253.8,
+      "label": "ID 93 - vivienda (254 m2)"
+    },
+    {
+      "det_id": 26,
+      "vlm_class": "vivienda",
+      "area_m2": 105.5,
+      "label": "ID 26 - vivienda (106 m2)"
+    },
+    {
+      "det_id": 14,
+      "vlm_class": "no_edificacion_fp",
+      "area_m2": 167.1,
+      "label": "ID 14 - no_edificacion_fp (167 m2)"
+    },
+    {
+      "det_id": 88,
+      "vlm_class": "almacen_o_cobertizo",
+      "area_m2": 20.1,
+      "label": "ID 88 - almacen_o_cobertizo (20 m2)"
+    },
+    {
+      "det_id": 128,
+      "vlm_class": "no_edificacion_fp",
+      "area_m2": 147.6,
+      "label": "ID 128 - no_edificacion_fp (148 m2)"
+    },
+    {
+      "det_id": 3,
+      "vlm_class": "no_edificacion_fp",
+      "area_m2": 300.1,
+      "label": "ID 3 - no_edificacion_fp (300 m2)"
+    }
+  ]
+}

@@ -246,3 +246,12 @@ zotero_local_key.json
 
 # Tarea 5
 !Tareas/Tarea_5/viewers/junta_propietarios.html
+
+# Trabajo de Fin de Asignatura
+!Tareas/Trabajo_Fin_Asignatura/map.html
+!Tareas/Trabajo_Fin_Asignatura/data/
+!Tareas/Trabajo_Fin_Asignatura/data/**
+!Tareas/Trabajo_Fin_Asignatura/cards/
+!Tareas/Trabajo_Fin_Asignatura/cards/**
+!Tareas/Trabajo_Fin_Asignatura/img/
+!Tareas/Trabajo_Fin_Asignatura/img/**

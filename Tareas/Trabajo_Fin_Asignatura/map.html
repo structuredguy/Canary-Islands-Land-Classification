@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Mapa Interactivo - Policia Urbana Aerea</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    #app {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      width: 100%;
+    }
+    .topbar {
+      background: #0f172a;
+      border-bottom: 1px solid #334155;
+      padding: 8px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      z-index: 1000;
+    }
+    .topbar a.back {
+      color: #93c5fd;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .title-wrap {
+      display: flex;
+      flex-direction: column;
+      min-width: 140px;
+      flex: 1 1 auto;
+    }
+    .title-wrap .t-main {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .title-wrap .t-sub {
+      font-size: 11px;
+      color: #94a3b8;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      align-items: center;
+    }
+    .chip {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+    .chip-viv { background: rgba(239, 68, 68, 0.2); border-color: #ef4444; color: #fecaca; }
+    .chip-alm { background: rgba(245, 158, 11, 0.2); border-color: #f59e0b; color: #fde68a; }
+    .chip-fp  { background: rgba(148, 163, 184, 0.2); border-color: #94a3b8; color: #e2e8f0; }
+    #caseSelect {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #475569;
+      border-radius: 6px;
+      padding: 4px 6px;
+      font-size: 12px;
+      max-width: 230px;
+    }
+    #map {
+      flex: 1 1 auto;
+      width: 100%;
+      background: #1e293b;
+    }
+    .leaflet-popup-content-wrapper {
+      padding: 0;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+      color: #0f172a;
+    }
+    .leaflet-popup-content {
+      margin: 0;
+      width: 290px !important;
+    }
+    .pop-head {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 7px 10px;
+      font-size: 12px;
+      line-height: 1.35;
+    }
+    .pop-badge {
+      display: inline-block;
+      color: #ffffff;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 11px;
+      margin: 0 3px;
+    }
+    .pop-body {
+      padding: 8px 10px;
+      font-size: 12px;
+      line-height: 1.35;
+    }
+    .pop-reason {
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    .pop-obs {
+      font-size: 11px;
+      color: #334155;
+      margin-bottom: 3px;
+    }
+    .pop-meta {
+      font-size: 10px;
+      color: #475569;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 4px;
+      margin-top: 5px;
+      margin-bottom: 6px;
+    }
+    .pop-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      border: 1px solid #cbd5e1;
+    }
+    .legend {
+      background: rgba(15, 23, 42, 0.9);
+      color: #f8fafc;
+      padding: 6px 9px;
+      border-radius: 6px;
+      border: 1px solid #475569;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+    @media (max-width: 600px) {
+      .leaflet-popup-content { width: 255px !important; }
+      #caseSelect { width: 100%; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+<div id="app">
+  <div class="topbar">
+    <a class="back" href="./">&larr; Resumen</a>
+    <div class="title-wrap">
+      <div class="t-main" id="aoiTitle">Policia Urbana Aerea</div>
+      <div class="t-sub" id="aoiSub">Cargando datos...</div>
+    </div>
+    <div class="chips" id="kpiChips"></div>
+    <select id="caseSelect" aria-label="Casos clave">
+      <option value="">Casos clave...</option>
+    </select>
+  </div>
+  <div id="map"></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  const CLASS_COLORS = {
+    vivienda: "#ef4444",
+    almacen_o_cobertizo: "#f59e0b",
+    no_edificacion_fp: "#94a3b8"
+  };
+
+  function escHtml(s) {
+    return String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function makePopupHtml(p) {
+    const cls = p.vlm_class || "no_edificacion_fp";
+    const col = CLASS_COLORS[cls] || "#64748b";
+    const confPct = Math.round((Number(p.vlm_confidence) || 0) * 100);
+    const area = (Number(p.area_m2) || 0).toFixed(1);
+    const poolTxt = (Number(p.near_pool_25m_m2) || 0) >= 2.5
+      ? `${Number(p.near_pool_25m_m2).toFixed(1)} m2`
+      : "no";
+    const grTxt = `${Math.round(Number(p.green_roof_pct) || 0)}%`;
+    const thumbHtml = p.card_thumb
+      ? `<img class="pop-img" src="${escHtml(p.card_thumb)}" alt="Card ID ${escHtml(p.det_id)}" loading="lazy" />`
+      : "";
+    return `
+      <div class="pop-head">
+        <strong>ID ${escHtml(p.det_id)}</strong>
+        <span class="pop-badge" style="background:${col};">${escHtml(cls)}</span>
+        ${confPct}% &middot; ${area} m2 &middot; ${escHtml(p.ETIQUETA || "SR")}
+      </div>
+      <div class="pop-body">
+        <div class="pop-reason">${escHtml(p.reason_es || "")}</div>
+        <div class="pop-obs"><strong>Roof:</strong> ${escHtml(p.roof_obs || "-")}</div>
+        <div class="pop-obs"><strong>Context:</strong> ${escHtml(p.context_obs || "-")}</div>
+        <div class="pop-meta">
+          RC: ${escHtml(p.parcel_rc || "-")} &middot;
+          Pool 25m: ${poolTxt} &middot;
+          Green roof: ${grTxt}<br/>
+          Model: ${escHtml(p.vlm_model || "-")}
+        </div>
+        ${thumbHtml}
+      </div>`;
+  }
+
+  const grafcanOrto = L.tileLayer.wms("https://idecan1.grafcan.es/ServicioWMS/OrtoExpress", {
+    layers: "ortoexpress",
+    format: "image/jpeg",
+    transparent: false,
+    version: "1.1.1",
+    maxZoom: 21,
+    attribution: "&copy; GRAFCAN / IDECanarias"
+  });
+
+  const esriSat = L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    {
+      maxZoom: 20,
+      attribution: "Tiles &copy; Esri"
+    }
+  );
+
+  const osm = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 20,
+    attribution: "&copy; OpenStreetMap"
+  });
+
+  const map = L.map("map", {
+    center: [28.015, -16.658],
+    zoom: 16,
+    layers: [grafcanOrto]
+  });
+
+  const layerViv = L.geoJSON(null, {
+    style: { color: "#ef4444", weight: 2.2, fillColor: "#ef4444", fillOpacity: 0.25 },
+    onEachFeature: (f, l) => l.bindPopup(makePopupHtml(f.properties), { maxWidth: 310 })
+  }).addTo(map);
+
+  const layerAlm = L.geoJSON(null, {
+    style: { color: "#f59e0b", weight: 2.2, fillColor: "#f59e0b", fillOpacity: 0.25 },
+    onEachFeature: (f, l) => l.bindPopup(makePopupHtml(f.properties), { maxWidth: 310 })
+  }).addTo(map);
+
+  const layerFp = L.geoJSON(null, {
+    style: { color: "#94a3b8", weight: 1.5, fillColor: "#94a3b8", fillOpacity: 0.14 },
+    onEachFeature: (f, l) => l.bindPopup(makePopupHtml(f.properties), { maxWidth: 310 })
+  });
+
+  const layerCatastro = L.geoJSON(null, {
+    style: { color: "#3b82f6", weight: 1.4, fillColor: "#3b82f6", fillOpacity: 0.16 },
+    onEachFeature: (f, l) => {
+      const p = f.properties || {};
+      l.bindPopup(
+        `<div class="pop-head"><strong>Catastro SR (Stage 0)</strong></div>
+         <div class="pop-body">
+           <div><strong>Ref:</strong> ${escHtml(p.reference || "-")}</div>
+           <div><strong>Use:</strong> ${escHtml(p.currentUse || "-")}</div>
+           <div><strong>Zone:</strong> ${escHtml(p.ETIQUETA || "-")} &middot; ${Number(p.area_m2 || 0).toFixed(0)} m2</div>
+         </div>`
+      );
+    }
+  });
+
+  const baseMaps = {
+    "GRAFCAN OrtoExpress": grafcanOrto,
+    "Esri Satellite": esriSat,
+    "OpenStreetMap": osm
+  };
+
+  const overlayMaps = {
+    "Vivienda (IA + VLM)": layerViv,
+    "Almacen / Cobertizo": layerAlm,
+    "Falso positivo / Piscina": layerFp,
+    "Stage 0: Catastro SR": layerCatastro
+  };
+
+  L.control.layers(baseMaps, overlayMaps, { collapsed: true }).addTo(map);
+
+  const legend = L.control({ position: "bottomleft" });
+  legend.onAdd = () => {
+    const div = L.DomUtil.create("div", "legend");
+    div.innerHTML = `
+      <div><span class="legend-dot" style="background:#ef4444;"></span>Vivienda</div>
+      <div><span class="legend-dot" style="background:#f59e0b;"></span>Almacen / Cobertizo</div>
+      <div><span class="legend-dot" style="background:#94a3b8;"></span>FP / Piscina (off)</div>
+      <div><span class="legend-dot" style="background:#3b82f6;"></span>Catastro SR (off)</div>
+    `;
+    return div;
+  };
+  legend.addTo(map);
+
+  const featureIndex = new Map();
+
+  async function init() {
+    const cacheBust = `?v=${Date.now()}`;
+    const [metaRes, s3Res, s0Res] = await Promise.all([
+      fetch("data/metadata.json" + cacheBust),
+      fetch("data/stage3_detections.geojson" + cacheBust),
+      fetch("data/stage0_catastro_sr.geojson" + cacheBust).catch(() => null)
+    ]);
+
+    const meta = await metaRes.json();
+    const s3 = await s3Res.json();
+
+    document.getElementById("aoiTitle").textContent = `Policia Urbana Aerea - ${meta.aoi_name}`;
+    document.getElementById("aoiSub").textContent =
+      `${meta.total_detections} detecciones | ${meta.layer_name} | ${meta.generated_utc}`;
+
+    const c = meta.class_counts || {};
+    document.getElementById("kpiChips").innerHTML = `
+      <span class="chip chip-viv">Vivienda: ${c.vivienda || 0}</span>
+      <span class="chip chip-alm">Almacen: ${c.almacen_o_cobertizo || 0}</span>
+      <span class="chip chip-fp">FP/Pool: ${c.no_edificacion_fp || 0}</span>
+    `;
+
+    for (const feat of s3.features || []) {
+      const cls = feat.properties && feat.properties.vlm_class;
+      const target = cls === "vivienda" ? layerViv : (cls === "almacen_o_cobertizo" ? layerAlm : layerFp);
+      target.addData(feat);
+    }
+
+    [layerViv, layerAlm, layerFp].forEach((grp) => {
+      grp.eachLayer((l) => {
+        if (l.feature && l.feature.properties) {
+          featureIndex.set(Number(l.feature.properties.det_id), { layer: l, group: grp });
+        }
+      });
+    });
+
+    if (s0Res && s0Res.ok) {
+      const s0 = await s0Res.json();
+      layerCatastro.addData(s0);
+    }
+
+    if (Array.isArray(meta.bounds_swne) && meta.bounds_swne.length === 4) {
+      const [s, w, n, e] = meta.bounds_swne;
+      map.fitBounds([[s, w], [n, e]], { padding: [16, 16] });
+    }
+
+    const sel = document.getElementById("caseSelect");
+    for (const item of meta.featured_cases || []) {
+      const opt = document.createElement("option");
+      opt.value = String(item.det_id);
+      opt.textContent = item.label;
+      sel.appendChild(opt);
+    }
+
+    sel.addEventListener("change", () => {
+      const id = Number(sel.value);
+      if (!id || !featureIndex.has(id)) return;
+      const entry = featureIndex.get(id);
+      if (!map.hasLayer(entry.group)) {
+        map.addLayer(entry.group);
+      }
+      map.fitBounds(entry.layer.getBounds(), { maxZoom: 19, padding: [36, 36] });
+      entry.layer.openPopup();
+    });
+  }
+
+  init().catch((err) => {
+    document.getElementById("aoiSub").textContent = "Error cargando datos: " + err.message;
+  });
+</script>
+</body>
+</html>
