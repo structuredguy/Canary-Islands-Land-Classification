@@ -2,8 +2,24 @@
 
 Caso de estudio: **El Fraile (Arona, Tenerife)** · Auditoría automatizada de edificaciones no registradas en *Suelo Rústico* combinando GIS determinístico, **DINOv2 + SAM 2.1**, filtro espectral **HSV** y verificación contextual con **VLM (Gemini 3.5 Flash-Lite vs. Qwen2.5-VL local)**.
 
+- **[Informe Final Completo (PDF)](casos/Informe_Final_Policia_Aerea_del_Suelo.pdf)** *(Expansión urbana GEE 2017–2025, Doble Flujo Directo + Inverso, 18 EENNPP, Registro Oficial CEE y Anexos I–IV)*
 - **[Abrir Mapa Interactivo (Leaflet)](map.html)** *(orto GRAFCAN, capas por clase, popups con razonamiento y tarjeta dual-view)*
 - **[Volver al índice principal](../../index.md)** · **[Código fuente (`QGIS-testing`)](https://github.com/canarionyc/QGIS-testing/tree/main/QGIS_projects/urban_aerial_police)**
+
+---
+
+## Dosieres Individuales de Casos Verificados en EENNPP (PDF)
+
+| Caso | Flujo | Espacio Natural (ENP) | Ref. Catastral | Año | CEE Oficial | Dosier PDF |
+| :--- | :--- | :--- | :--- |---:|:---|:---|
+| **Hacienda Lomo Cardón / Vrbo** | Ambos | Barranco del Infierno (`SRPN`) | `38001A00400128` | 1988 | NO (0) | [Descargar PDF](casos/01_38001A00400128_Barranco_del_Infierno.pdf) |
+| **Casa Martin (Booking.com)** | Inverso | Montaña de Guaza (`SRPA-1`, borde) | `38006A00200020` | 1995 | NO (0) | [Descargar PDF](casos/02_38006A00200020_Casa_Martin_Montana_de_Guaza.pdf) |
+| **Tenplata / Templata** | Inverso | Barranco de Erques (`SRPN`) | `38001A01100082` | 2002 | NO (0) *(P.96: G)* | [Descargar PDF](casos/01_38001A01100082_Tenplata_Barranco_de_Erques.pdf) |
+| **Villa Diana (Lomo Cardón)** | Directo | Barranco del Infierno (`SRPN`) | `38001A00400123` | 1987 | NO (0) | [Descargar PDF](casos/02_38001A00400123_Barranco_del_Infierno.pdf) |
+| **Ampliación sin catastrar (358 m²)** | Directo | Montaña de Guaza (`SRPN-1`) | `38006A00200016` | 1990 | NO (0) | [Descargar PDF](casos/04_38006A00200016_Montana_de_Guaza.pdf) |
+| **Finca residencial con piscina** | Directo | Barranco de Erques (`SRPN`) | `38001A01100074` | 1993 | NO (0) | [Descargar PDF](casos/03_38001A01100074_Barranco_de_Erques.pdf) |
+| **Resumen Corredor 18 EENNPP** | Inverso | 18 EENNPP costeros (Sur y Oeste) | — | — | 8/8 sin CEE | [Descargar PDF](casos/Informe_Corredor_18_EENNPP.pdf) |
+| **Piloto Barranco de Erques** | Inverso | Barranco de Erques (`T-30`) | — | — | Verificado | [Descargar PDF](casos/Informe_Piloto_Barranco_de_Erques.pdf) |
 
 ---
 
