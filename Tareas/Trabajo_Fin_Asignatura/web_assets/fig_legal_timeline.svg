@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="183.6pt" viewBox="0 0 648 183.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T06:12:01.717420</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 183.6 
+L 648 183.6 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 17.28 97.4 
+L 630.72 97.4 
+" clip-path="url(#p92f4e20dc6)" style="fill: none; stroke: #334155; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 36.45 97.4 
+L 36.45 71.477559 
+" clip-path="url(#p92f4e20dc6)" style="fill: none; stroke: #1b365d; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 132.3 97.4 
+L 132.3 123.322441 
+" clip-path="url(#p92f4e20dc6)" style="fill: none; stroke: #0f766e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 228.15 97.4 
+L 228.15 71.477559 
+" clip-path="url(#p92f4e20dc6)" style="fill: none; stroke: #64748b; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 324 97.4 
+L 324 123.322441 
+" clip-path="url(#p92f4e20dc6)" style="fill: none; stroke: #d97706; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 419.85 97.4 
+L 419.85 71.477559 
+" clip-path="url(#p92f4e20dc6)" style="fill: none; stroke: #2563eb; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 515.7 97.4 
+L 515.7 123.322441 
+" clip-path="url(#p92f4e20dc6)" style="fill: none; stroke: #dc2626; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 611.55 97.4 
+L 611.55 71.477559 
+" clip-path="url(#p92f4e20dc6)" style="fill: none; stroke: #0f766e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m53020df299" d="M 0 4.609772 
+C 1.222526 4.609772 2.395145 4.124058 3.259601 3.259601 
+C 4.124058 2.395145 4.609772 1.222526 4.609772 0 
+C 4.609772 -1.222526 4.124058 -2.395145 3.259601 -3.259601 
+C 2.395145 -4.124058 1.222526 -4.609772 0 -4.609772 
+C -1.222526 -4.609772 -2.395145 -4.124058 -3.259601 -3.259601 
+C -4.124058 -2.395145 -4.609772 -1.222526 -4.609772 0 
+C -4.609772 1.222526 -4.124058 2.395145 -3.259601 3.259601 
+C -2.395145 4.124058 -1.222526 4.609772 0 4.609772 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p92f4e20dc6)">
+     <use xlink:href="#m53020df299" x="36.45" y="97.4" style="fill: #1b365d; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 11.98125 71.557356 
+L 60.91875 71.557356 
+Q 63.15875 71.557356 63.15875 69.317356 
+L 63.15875 46.206106 
+Q 63.15875 43.966106 60.91875 43.966106 
+L 11.98125 43.966106 
+Q 9.74125 43.966106 9.74125 46.206106 
+L 9.74125 69.317356 
+Q 9.74125 71.557356 11.98125 71.557356 
+z
+" style="fill: #f8fafc; stroke: #1b365d; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(16.0625 52.014856)">Ley 12/1994</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(11.98125 59.957356)">Red EENNPP &amp;</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(18.04625 67.899856)">PGO Arona</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1b365d" x="36.45" y="111.255714" transform="rotate(-0 36.45 111.255714)">1994</text>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m54a51889ab" d="M 0 4.609772 
+C 1.222526 4.609772 2.395145 4.124058 3.259601 3.259601 
+C 4.124058 2.395145 4.609772 1.222526 4.609772 0 
+C 4.609772 -1.222526 4.124058 -2.395145 3.259601 -3.259601 
+C 2.395145 -4.124058 1.222526 -4.609772 0 -4.609772 
+C -1.222526 -4.609772 -2.395145 -4.124058 -3.259601 -3.259601 
+C -4.124058 -2.395145 -4.609772 -1.222526 -4.609772 0 
+C -4.609772 1.222526 -4.124058 2.395145 -3.259601 3.259601 
+C -2.395145 4.124058 -1.222526 4.609772 0 4.609772 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p92f4e20dc6)">
+     <use xlink:href="#m54a51889ab" x="132.3" y="97.4" style="fill: #0f766e; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <g id="patch_3">
+     <path d="M 102.3025 151.123644 
+L 162.2975 151.123644 
+Q 164.5375 151.123644 164.5375 148.883644 
+L 164.5375 125.482644 
+Q 164.5375 123.242644 162.2975 123.242644 
+L 102.3025 123.242644 
+Q 100.0625 123.242644 100.0625 125.482644 
+L 100.0625 148.883644 
+Q 100.0625 151.123644 102.3025 151.123644 
+z
+" style="fill: #f8fafc; stroke: #0f766e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(102.3025 131.057644)">Decreto 117/2006</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(109.95125 139.000144)">Habitabilidad</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(115.353125 147.466144)">(&gt;= 25 m²)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f766e" x="132.3" y="87.715036" transform="rotate(-0 132.3 87.715036)">2006</text>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m089361b6a7" d="M 0 4.609772 
+C 1.222526 4.609772 2.395145 4.124058 3.259601 3.259601 
+C 4.124058 2.395145 4.609772 1.222526 4.609772 0 
+C 4.609772 -1.222526 4.124058 -2.395145 3.259601 -3.259601 
+C 2.395145 -4.124058 1.222526 -4.609772 0 -4.609772 
+C -1.222526 -4.609772 -2.395145 -4.124058 -3.259601 -3.259601 
+C -4.124058 -2.395145 -4.609772 -1.222526 -4.609772 0 
+C -4.609772 1.222526 -4.124058 2.395145 -3.259601 3.259601 
+C -2.395145 4.124058 -1.222526 4.609772 0 4.609772 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p92f4e20dc6)">
+     <use xlink:href="#m089361b6a7" x="228.15" y="97.4" style="fill: #64748b; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <g id="patch_4">
+     <path d="M 203.236875 71.557356 
+L 253.063125 71.557356 
+Q 255.303125 71.557356 255.303125 69.317356 
+L 255.303125 46.577356 
+Q 255.303125 44.337356 253.063125 44.337356 
+L 203.236875 44.337356 
+Q 200.996875 44.337356 200.996875 46.577356 
+L 200.996875 69.317356 
+Q 200.996875 71.557356 203.236875 71.557356 
+z
+" style="fill: #f8fafc; stroke: #64748b; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(211.8225 52.014856)">TSJC 2014</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(203.236875 59.957356)">Anulación PGO</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(209.01875 67.899856)">Arona 2011</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #64748b" x="228.15" y="111.255714" transform="rotate(-0 228.15 111.255714)">2014</text>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m0c78d06100" d="M 0 4.609772 
+C 1.222526 4.609772 2.395145 4.124058 3.259601 3.259601 
+C 4.124058 2.395145 4.609772 1.222526 4.609772 0 
+C 4.609772 -1.222526 4.124058 -2.395145 3.259601 -3.259601 
+C 2.395145 -4.124058 1.222526 -4.609772 0 -4.609772 
+C -1.222526 -4.609772 -2.395145 -4.124058 -3.259601 -3.259601 
+C -4.124058 -2.395145 -4.609772 -1.222526 -4.609772 0 
+C -4.609772 1.222526 -4.124058 2.395145 -3.259601 3.259601 
+C -2.395145 4.124058 -1.222526 4.609772 0 4.609772 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p92f4e20dc6)">
+     <use xlink:href="#m0c78d06100" x="324" y="97.4" style="fill: #d97706; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <g id="patch_5">
+     <path d="M 294.0025 150.608894 
+L 353.9975 150.608894 
+Q 356.2375 150.608894 356.2375 148.368894 
+L 356.2375 125.482644 
+Q 356.2375 123.242644 353.9975 123.242644 
+L 294.0025 123.242644 
+Q 291.7625 123.242644 291.7625 125.482644 
+L 291.7625 148.368894 
+Q 291.7625 150.608894 294.0025 150.608894 
+z
+" style="fill: #f8fafc; stroke: #d97706; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(294.0025 131.057644)">Decreto 113/2015</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(298.295625 139.000144)">Reglamento VV</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(309.813125 146.951394)">Canarias</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d97706" x="324" y="87.715036" transform="rotate(-0 324 87.715036)">2015</text>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="mdf732fd058" d="M 0 4.609772 
+C 1.222526 4.609772 2.395145 4.124058 3.259601 3.259601 
+C 4.124058 2.395145 4.609772 1.222526 4.609772 0 
+C 4.609772 -1.222526 4.124058 -2.395145 3.259601 -3.259601 
+C 2.395145 -4.124058 1.222526 -4.609772 0 -4.609772 
+C -1.222526 -4.609772 -2.395145 -4.124058 -3.259601 -3.259601 
+C -4.124058 -2.395145 -4.609772 -1.222526 -4.609772 0 
+C -4.609772 1.222526 -4.124058 2.395145 -3.259601 3.259601 
+C -2.395145 4.124058 -1.222526 4.609772 0 4.609772 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p92f4e20dc6)">
+     <use xlink:href="#mdf732fd058" x="419.85" y="97.4" style="fill: #2563eb; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <g id="patch_6">
+     <path d="M 398.115625 71.557356 
+L 441.584375 71.557356 
+Q 443.824375 71.557356 443.824375 69.317356 
+L 443.824375 46.206106 
+Q 443.824375 43.966106 441.584375 43.966106 
+L 398.115625 43.966106 
+Q 395.875625 43.966106 395.875625 46.206106 
+L 395.875625 69.317356 
+Q 395.875625 71.557356 398.115625 71.557356 
+z
+" style="fill: #f8fafc; stroke: #2563eb; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(401.49 52.014856)">Ley 4/2017</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(398.115625 59.957356)">Ley del Suelo</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(400.59875 67.899856)">de Canarias</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2563eb" x="419.85" y="111.255714" transform="rotate(-0 419.85 111.255714)">2017</text>
+   </g>
+   <g id="PathCollection_6">
+    <defs>
+     <path id="ma2db9edace" d="M 0 4.609772 
+C 1.222526 4.609772 2.395145 4.124058 3.259601 3.259601 
+C 4.124058 2.395145 4.609772 1.222526 4.609772 0 
+C 4.609772 -1.222526 4.124058 -2.395145 3.259601 -3.259601 
+C 2.395145 -4.124058 1.222526 -4.609772 0 -4.609772 
+C -1.222526 -4.609772 -2.395145 -4.124058 -3.259601 -3.259601 
+C -4.124058 -2.395145 -4.609772 -1.222526 -4.609772 0 
+C -4.609772 1.222526 -4.124058 2.395145 -3.259601 3.259601 
+C -2.395145 4.124058 -1.222526 4.609772 0 4.609772 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p92f4e20dc6)">
+     <use xlink:href="#ma2db9edace" x="515.7" y="97.4" style="fill: #dc2626; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <g id="patch_7">
+     <path d="M 490.550625 150.608894 
+L 540.849375 150.608894 
+Q 543.089375 150.608894 543.089375 148.368894 
+L 543.089375 125.482644 
+Q 543.089375 123.242644 540.849375 123.242644 
+L 490.550625 123.242644 
+Q 488.310625 123.242644 488.310625 125.482644 
+L 488.310625 148.368894 
+Q 488.310625 150.608894 490.550625 150.608894 
+z
+" style="fill: #f8fafc; stroke: #dc2626; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(494.11125 131.057644)">RD 390/2021</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(490.550625 139.000144)">CEE obligatorio</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(497.985625 146.951394)">en alquiler</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #dc2626" x="515.7" y="87.715036" transform="rotate(-0 515.7 87.715036)">2021</text>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p92f4e20dc6)">
+     <use xlink:href="#m54a51889ab" x="611.55" y="97.4" style="fill: #0f766e; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <g id="patch_8">
+     <path d="M 586.920625 71.557356 
+L 636.179375 71.557356 
+Q 638.419375 71.557356 638.419375 69.317356 
+L 638.419375 46.568606 
+Q 638.419375 44.328606 636.179375 44.328606 
+L 586.920625 44.328606 
+Q 584.680625 44.328606 584.680625 46.568606 
+L 584.680625 69.317356 
+Q 584.680625 71.557356 586.920625 71.557356 
+z
+" style="fill: #f8fafc; stroke: #0f766e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(586.920625 52.006106)">Auditoría 2026</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(592.694375 59.948606)">Doble Flujo</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e293b" transform="translate(593.160625 67.899856)">18 EENNPP</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f766e" x="611.55" y="111.255714" transform="rotate(-0 611.55 111.255714)">2026</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Calibri', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1b365d" x="324" y="11.7" transform="rotate(-0 324 11.7)">Hitos normativos y técnicos de referencia (1994–2026)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p92f4e20dc6">
+   <rect x="4.5" y="15.7" width="639" height="163.4"/>
+  </clipPath>
+ </defs>
+</svg>
