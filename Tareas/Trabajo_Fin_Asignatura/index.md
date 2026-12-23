@@ -128,6 +128,32 @@ La experiencia del piloto de **El Fraile (Arona)** demostró que el barrido aér
 
 ---
 
+# Capítulo 2b — Piloto Diagnóstico en El Fraile (Arona): Hallazgos, Trampas Legales y Validación IA
+
+Antes de escalar la auditoría a los 12 municipios costeros, el piloto de **El Fraile (Arona)** permitió descubrir anomalías territoriales, jurídicas y catastrales clave que estructuran el sistema completo.
+
+## 2b.1 Trampas jurídicas y paradojas catastrales verificadas
+
+- **Reviviscencia del PGO de Arona de 1994:** La sentencia del **TSJC de 25 de abril de 2014** anuló íntegramente el PGO de 2011, devolviendo vigencia al **PGO de 1994**. En la capa homogeneizada SIPU 2.1, `SRPA-1` traduce el antiguo `SNU 16a` (*Interés Agrícola*). En las bandas de protección de infraestructuras (`SRPI`, `187` edificios con solape en Arona), la cartografía real sobre ortofoto prevalece sobre esquinas CAD esquemáticas de 1994 (óvalo B).
+- **Paradoja Catastro frente a Registro de la Propiedad:** Aunque las viviendas sin licencia en Suelo Rústico no pueden inscribirse en el Registro de la Propiedad, el Catastro fiscal sí las cartografía y tributa: en Arona afloran **`3.065` edificios en `SR*`**, de los cuales **`2.452` (`80,0 %`)** constan ya como residenciales (`296` en el entorno inmediato de El Fraile). No obstante, el Catastro es una foto fija fiscal que también contiene etiquetas obsoletas (p. ej., `38006A00400277`, rotulada como residencial pese a presentar aspecto de nave y acopios).
+- **Parcelaciones informales en fincas indivisas (Estrella del Sur):** Fincas rústicas de gran tamaño sin segregación legal (`38006A00400359` de `8.830 m²`, `00384` de `4.846 m²`, `00356` de `12.625 m²`, `00358` de `16.146 m²`) albergan calles privadas pavimentadas, chalets y piscinas, detectables de forma determinista por anomalía de cardinalidad (`área > 3.000 m²` y `>= 2` viviendas).
+- **Piscinas («albercas») codificadas como edificios (`002200800CS30B`):** En *C/ Trujillo 2* (1997), una piscina con forma orgánica/riñón de `20,3 m²` figura fusionada dentro del edificio residencial en Catastro INSPIRE (`DEPORTIVO 19 m²`, `numberOfFloorsAboveGround = 0`). En Canarias persiste la picaresca histórica de declarar piscinas recreativas como *albercas* agrícolas (e incluso trampolines como «torres de observación de calidad del agua»).
+
+## 2b.2 Parque informal de caravanas/bungalows y validación VLM (`191` tarjetas)
+
+El mayor foco sin catastrar de El Fraile —el **parque informal de caravanas y bungalows en `38006A00400280`** (`16.464 m²`, al noroeste)— había sido descartado inicialmente por un filtro de manchas `> 5.000 m²`. Al segmentarlo mediante máximos locales `5×5`, se recuperaron **`32` viviendas no catastradas (`4.150,1 m²`)**.
+
+| Métrica de validación en El Fraile (`191` detecciones `strict_p90`) | `vivienda` | `almacen_o_cobertizo` | `no_edificacion_fp` |
+| :--- | ---: | ---: | ---: |
+| Polígonos clasificados por Gemini v3 (`74,3 s`, 0 fallos) | **67** (`13.519 m²`) | **61** (`6.844 m²`) | **63** (`33,0 %` FP filtrados) |
+| Presencia de piscina/jacuzzi `>= 2,5 m²` en `25 m` (**separación `4,5×`**) | **40 (`59,7 %`)** | **8 (`13,1 %`)** | `17` *(incl. 5 piscinas HSV)* |
+
+En la comparativa sobre `N = 70` tarjetas duales (`896×448 px`, 6-shot), **`Gemini 3.5 Flash-Lite`** fue ~`15×` más rápido que **`Qwen2.5-VL-7B`** local en RTX 5070 (`74,3 s` frente a `~16 s/tarjeta`) y alcanzó **`10/10`** en el conjunto visual de control (`60,0 %` acuerdo 3 clases / `81,4 %` binario con el modelo local).
+
+<div class="uap-grid"><div class="uap-card"><div class="uap-head risk-30">Piscina «alberca» (002200800CS30B)</div><img src="web_assets/fig_elfraile_pool_002200800CS30B.jpg" alt="Piscina 002200800CS30B"/><div class="uap-body"><p>Piscina orgánica/riñón de 20,3 m² (<code>floors = 0</code>) codificada dentro de un edificio residencial en Estrella del Sur.</p></div></div><div class="uap-card"><div class="uap-head risk-80">Parque caravanas/bungalows (38006A00400280)</div><img src="web_assets/elfraile_det_0026.jpg" alt="Parque caravanas ID 26"/><div class="uap-body"><p>32 viviendas/bungalows sin catastrar (4.150 m²) recuperados al dividir clústeres &gt; 1.500 m².</p></div></div><div class="uap-card"><div class="uap-head risk-35">Cubierta verde + piscina 3 m (ID 93)</div><img src="web_assets/elfraile_det_0093.jpg" alt="Cubierta verde ID 93"/><div class="uap-body"><p>Cubierta plana verde (254 m²) + piscina de 5,6 m²: separación estadística 4,5× entre vivienda y almacén.</p></div></div></div>
+
+---
+
 # Capítulo 3 — Resultados Consolidados del Corredor Costero
 
 ## 3.1 Depuración visual y separación por Registro Oficial de CEE
@@ -181,6 +207,10 @@ Todos los dosieres individuales están publicados en el portal web del proyecto 
 - **Regularización catastral y control de uso turístico en fincas pre-1994:** Cotejar licencias originales y posible explotación turística en **Hacienda Lomo Cardón** (`38001A00400128`, `636 m²` vivienda + `126 m²` piscina bajo etiqueta agraria y anuncio Vrbo) y **Villa Diana** (`38001A00400123`), así como verificar mediante fotografía aérea histórica la fecha del ala de `358 m²` de **Montaña de Guaza** (`38006A00200016`).
 - **Mejora de datos públicos:** Comunicar a la Dirección General de Ordenación Turística las desviaciones sistemáticas de geocodificación detectadas en el Registro VV (p. ej., los 9 expedientes de *Bungalows Tamaragua* situados sobre la ladera protegida de Montaña de Guaza) y exigir la referencia catastral completa de 20 caracteres en toda declaración responsable turística, enlazada automáticamente al Registro de CEE.
 
+## 4.3 Cautela especial sobre el Suelo Rústico de Asentamiento Rural (`SRAR`) y Protección Agraria (`SRPA`)
+
+Mención aparte merece la categoría de **Suelo Rústico de Asentamiento Rural (`SRAR` / `SRAS`, Art. 35–36 de la *Ley 4/2017*)** —así como las viviendas vinculadas a explotaciones en **Protección Agraria (`SRPA`)**—. Su finalidad legal es estrictamente social y productiva: permitir que pequeñas comunidades rurales residan en suelo rústico por necesidad de proximidad a las labores agrícolas tradicionales. Sin embargo, nuestro cruce espacial de establecimientos turísticos no-VV (Anexo I) demuestra que **`36` de los `45` alojamientos reglados en Suelo Rústico (`80,0 %`)** se concentran precisamente en **`SRAR` (`25`, 23 Casas Rurales)** y **`SRPA` (`11`, 8 Casas Rurales y 3 Hoteles Rurales)**. Sin un control estricto de la vinculación agraria y de la capacidad de carga, esta excepción legal puede desvirtuarse como puerta trasera para la terciarización turística mediante *Casas Rurales* y *Viviendas Vacacionales*.
+
 ---
 
 # Anexo I — Clasificación de Alojamientos Turísticos y Estadísticas por Clase de Suelo (`SRXX`)
@@ -225,7 +255,7 @@ El cruce espacial de los **`662`** establecimientos no-VV geocodificados de Tene
 
 *\*Nota: Los `234` establecimientos sin SIPU local se sitúan en municipios del Norte de Tenerife fuera de los 12 municipios del corredor costero analizado (`45` establecimientos en total se localizan en `SR*` y `21` dentro de `EENNPP`, destacando `11` en el Parque Rural de Teno y `1` Casa Rural —Altos Cruz de Tea— en Montaña Colorada, `SRPN`).*
 
-**Lectura clave:** El **100 %** de los hoteles convencionales y apartamentos turísticos del corredor costero se asientan en suelo urbano o urbanizable (`SU`/`SUNP`); la presencia reglada en Suelo Rústico (`45` casos) corresponde casi exclusivamente a **Casas Rurales (`37`)** y **Hoteles Rurales (`5`)**, concentrados en `SRAR` (asentamiento rural, `25`) y `SRPA` (protección agraria, `11`).
+**Lectura clave y cautela en `SRAR` / `SRPA`:** El **100 %** de los hoteles convencionales y apartamentos turísticos del corredor costero se asientan en suelo urbano o urbanizable (`SU`/`SUNP`); la presencia reglada en Suelo Rústico (`45` casos) corresponde casi exclusivamente a **Casas Rurales (`37`)** y **Hoteles Rurales (`5`)**, con un **`80,0 %` (`36/45`)** concentrado en **`SRAR`** (*Asentamiento Rural*, `25`) y **`SRPA`** (*Protección Agraria*, `11`). Dado que el asentamiento rural existe para facilitar la residencia de pequeñas comunidades ligadas al trabajo agrícola, estas categorías deben vigilarse con especial cautela frente a su posible abuso como vía de implantación de *Casas Rurales* y *Viviendas Vacacionales*.
 
 ---
 
