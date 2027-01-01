@@ -205,12 +205,13 @@
       ? `${Number(p.near_pool_25m_m2).toFixed(1)} m2`
       : "no";
     const grTxt = `${Math.round(Number(p.green_roof_pct) || 0)}%`;
+    const primaryId = p.parcel_rc ? escHtml(p.parcel_rc) : `ID ${escHtml(p.det_id)}`;
     const thumbHtml = p.card_thumb
-      ? `<img class="pop-img" src="${escHtml(p.card_thumb)}" alt="Card ID ${escHtml(p.det_id)}" loading="lazy" />`
+      ? `<img class="pop-img" src="${escHtml(p.card_thumb)}" alt="Card ${primaryId}" loading="lazy" />`
       : "";
     return `
       <div class="pop-head">
-        <strong>ID ${escHtml(p.det_id)}</strong>
+        <strong>${primaryId}</strong>
         <span class="pop-badge" style="background:${col};">${escHtml(cls)}</span>
         ${confPct}% &middot; ${area} m2 &middot; ${escHtml(p.ETIQUETA || "SR")}
       </div>
@@ -219,7 +220,6 @@
         <div class="pop-obs"><strong>Roof:</strong> ${escHtml(p.roof_obs || "-")}</div>
         <div class="pop-obs"><strong>Context:</strong> ${escHtml(p.context_obs || "-")}</div>
         <div class="pop-meta">
-          RC: ${escHtml(p.parcel_rc || "-")} &middot;
           Pool 25m: ${poolTxt} &middot;
           Green roof: ${grTxt}<br/>
           Model: ${escHtml(p.vlm_model || "-")}
@@ -315,6 +315,35 @@
   legend.addTo(map);
 
   const featureIndex = new Map();
+  const refcatIndex = new Map();
+
+  function addRefcatEntry(rcRaw, entry) {
+    const rc = String(rcRaw || "").trim().toUpperCase();
+    if (!rc) return;
+    if (!refcatIndex.has(rc)) refcatIndex.set(rc, []);
+    refcatIndex.get(rc).push(entry);
+  }
+
+  function focusRefcat(rcRaw) {
+    const rc = String(rcRaw || "").trim().toUpperCase();
+    const entries = refcatIndex.get(rc);
+    if (!entries || !entries.length) return false;
+    let combinedBounds = null;
+    for (const e of entries) {
+      if (!map.hasLayer(e.group)) map.addLayer(e.group);
+      const b = e.layer.getBounds ? e.layer.getBounds() : null;
+      if (b && b.isValid()) {
+        combinedBounds = combinedBounds ? combinedBounds.extend(b) : L.latLngBounds(b.getSouthWest(), b.getNorthEast());
+      }
+    }
+    if (combinedBounds && combinedBounds.isValid()) {
+      map.fitBounds(combinedBounds, { maxZoom: 19, padding: [36, 36] });
+    }
+    // Prefer opening a Stage 0 Catastro or vivienda popup first
+    const primary = entries.find((e) => e.group === layerCatastro) || entries.find((e) => e.group === layerViv) || entries[0];
+    if (primary && primary.layer.openPopup) primary.layer.openPopup();
+    return true;
+  }
 
   async function init() {
     const cacheBust = `?v=${Date.now()}`;
@@ -347,7 +376,9 @@
     [layerViv, layerAlm, layerFp].forEach((grp) => {
       grp.eachLayer((l) => {
         if (l.feature && l.feature.properties) {
-          featureIndex.set(Number(l.feature.properties.det_id), { layer: l, group: grp });
+          const entry = { layer: l, group: grp };
+          featureIndex.set(Number(l.feature.properties.det_id), entry);
+          addRefcatEntry(l.feature.properties.parcel_rc, entry);
         }
       });
     });
@@ -355,9 +386,36 @@
     if (s0Res && s0Res.ok) {
       const s0 = await s0Res.json();
       layerCatastro.addData(s0);
+      layerCatastro.eachLayer((l) => {
+        if (l.feature && l.feature.properties) {
+          addRefcatEntry(l.feature.properties.reference, { layer: l, group: layerCatastro });
+        }
+      });
     }
 
-    if (Array.isArray(meta.bounds_swne) && meta.bounds_swne.length === 4) {
+    const params = new URLSearchParams(window.location.search);
+    const qRefcat = params.get("refcat");
+    const qDet = Number(params.get("det"));
+    const qLat = parseFloat(params.get("lat"));
+    const qLng = parseFloat(params.get("lng"));
+    const qZoom = parseInt(params.get("z") || "19", 10);
+
+    let focused = false;
+    if (qRefcat) {
+      focused = focusRefcat(qRefcat);
+    } else if (qDet && featureIndex.has(qDet)) {
+      const entry = featureIndex.get(qDet);
+      if (!map.hasLayer(entry.group)) map.addLayer(entry.group);
+      map.fitBounds(entry.layer.getBounds(), { maxZoom: 19, padding: [36, 36] });
+      entry.layer.openPopup();
+      focused = true;
+    }
+    if (!focused && Number.isFinite(qLat) && Number.isFinite(qLng)) {
+      map.setView([qLat, qLng], Number.isFinite(qZoom) ? qZoom : 19);
+      L.circleMarker([qLat, qLng], { radius: 9, color: "#ef4444", weight: 2.5, fillOpacity: 0.15 }).addTo(map);
+      focused = true;
+    }
+    if (!focused && Array.isArray(meta.bounds_swne) && meta.bounds_swne.length === 4) {
       const [s, w, n, e] = meta.bounds_swne;
       map.fitBounds([[s, w], [n, e]], { padding: [16, 16] });
     }
@@ -366,7 +424,9 @@
     for (const item of meta.featured_cases || []) {
       const opt = document.createElement("option");
       opt.value = String(item.det_id);
-      opt.textContent = item.label;
+      const entry = featureIndex.get(Number(item.det_id));
+      const rc = entry && entry.layer.feature && entry.layer.feature.properties && entry.layer.feature.properties.parcel_rc;
+      opt.textContent = rc ? `${rc} — ${item.label.replace(/^ID\s*\d+\s*[:·-]\s*/i, "")}` : item.label;
       sel.appendChild(opt);
     }
 
@@ -379,6 +439,10 @@
       }
       map.fitBounds(entry.layer.getBounds(), { maxZoom: 19, padding: [36, 36] });
       entry.layer.openPopup();
+      const rc = entry.layer.feature && entry.layer.feature.properties && entry.layer.feature.properties.parcel_rc;
+      if (rc && window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", `?refcat=${encodeURIComponent(rc)}`);
+      }
     });
   }
 
